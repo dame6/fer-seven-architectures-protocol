@@ -1,0 +1,4002 @@
+[
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_14433751.jpg",
+  "train": "dataset/FER2013/train/angry/Training_44272003.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_14444117.jpg",
+  "train": "dataset/FER2013/train/angry/Training_95561877.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_1850005.jpg",
+  "train": "dataset/FER2013/train/fear/Training_54883964.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_20953901.jpg",
+  "train": "dataset/FER2013/train/sad/Training_1389634.jpg",
+  "ncc": 0.9886293411254883,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "sad"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_23120934.jpg",
+  "train": "dataset/FER2013/train/angry/Training_24816787.jpg",
+  "ncc": 1.0000003576278687,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_24606826.jpg",
+  "train": "dataset/FER2013/train/angry/Training_14849067.jpg",
+  "ncc": 1.0000003576278687,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_24760870.jpg",
+  "train": "dataset/FER2013/train/sad/Training_61977451.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "sad"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_26560060.jpg",
+  "train": "dataset/FER2013/train/angry/Training_9952687.jpg",
+  "ncc": 0.9605749845504761,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_27729759.jpg",
+  "train": "dataset/FER2013/train/angry/Training_96884909.jpg",
+  "ncc": 0.9530940651893616,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_33746988.jpg",
+  "train": "dataset/FER2013/train/angry/Training_36802920.jpg",
+  "ncc": 0.9999997019767761,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_33861977.jpg",
+  "train": "dataset/FER2013/train/angry/Training_14530363.jpg",
+  "ncc": 0.9797390103340149,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_35759444.jpg",
+  "train": "dataset/FER2013/train/angry/Training_33414933.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_37769125.jpg",
+  "train": "dataset/FER2013/train/angry/Training_71241230.jpg",
+  "ncc": 0.9958325624465942,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_38456003.jpg",
+  "train": "dataset/FER2013/train/angry/Training_27131777.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_39402661.jpg",
+  "train": "dataset/FER2013/train/angry/Training_28028740.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_41308674.jpg",
+  "train": "dataset/FER2013/train/angry/Training_2745951.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_42117104.jpg",
+  "train": "dataset/FER2013/train/angry/Training_7712259.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_43530807.jpg",
+  "train": "dataset/FER2013/train/angry/Training_72829395.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_43692546.jpg",
+  "train": "dataset/FER2013/train/angry/Training_25413066.jpg",
+  "ncc": 0.9983072876930237,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_44437242.jpg",
+  "train": "dataset/FER2013/train/angry/Training_77407481.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_50057556.jpg",
+  "train": "dataset/FER2013/train/angry/Training_49395862.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_50479717.jpg",
+  "train": "dataset/FER2013/train/angry/Training_13081843.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_50685265.jpg",
+  "train": "dataset/FER2013/train/angry/Training_25413066.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_51023332.jpg",
+  "train": "dataset/FER2013/train/angry/Training_19633287.jpg",
+  "ncc": 0.9945069551467896,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_51662301.jpg",
+  "train": "dataset/FER2013/train/angry/Training_37480357.jpg",
+  "ncc": 0.9686405062675476,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_59389857.jpg",
+  "train": "dataset/FER2013/train/angry/Training_27263765.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_60498147.jpg",
+  "train": "dataset/FER2013/train/sad/Training_4692293.jpg",
+  "ncc": 0.9587257504463196,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "sad"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_61043821.jpg",
+  "train": "dataset/FER2013/train/angry/Training_39549147.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_62268762.jpg",
+  "train": "dataset/FER2013/train/angry/Training_65866393.jpg",
+  "ncc": 0.9662065505981445,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_63127439.jpg",
+  "train": "dataset/FER2013/train/angry/Training_37054665.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_63729606.jpg",
+  "train": "dataset/FER2013/train/angry/Training_90326018.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_64954005.jpg",
+  "train": "dataset/FER2013/train/angry/Training_14530363.jpg",
+  "ncc": 0.9874292612075806,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_67702983.jpg",
+  "train": "dataset/FER2013/train/angry/Training_98835403.jpg",
+  "ncc": 0.9999997019767761,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_68156545.jpg",
+  "train": "dataset/FER2013/train/angry/Training_27131777.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_68462643.jpg",
+  "train": "dataset/FER2013/train/angry/Training_16527960.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_73408654.jpg",
+  "train": "dataset/FER2013/train/angry/Training_56880866.jpg",
+  "ncc": 0.9786893129348755,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_73860110.jpg",
+  "train": "dataset/FER2013/train/angry/Training_18219531.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_7588358.jpg",
+  "train": "dataset/FER2013/train/angry/Training_46026126.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_7622844.jpg",
+  "train": "dataset/FER2013/train/angry/Training_37552574.jpg",
+  "ncc": 0.986481249332428,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_77446000.jpg",
+  "train": "dataset/FER2013/train/angry/Training_64909824.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_80645015.jpg",
+  "train": "dataset/FER2013/train/angry/Training_27131777.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_8186613.jpg",
+  "train": "dataset/FER2013/train/angry/Training_18972883.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_82837122.jpg",
+  "train": "dataset/FER2013/train/angry/Training_1797833.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_87767900.jpg",
+  "train": "dataset/FER2013/train/angry/Training_70313637.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_88815839.jpg",
+  "train": "dataset/FER2013/train/angry/Training_33414933.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_92905981.jpg",
+  "train": "dataset/FER2013/train/angry/Training_25396368.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_9486917.jpg",
+  "train": "dataset/FER2013/train/sad/Training_88215080.jpg",
+  "ncc": 0.9664644002914429,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "sad"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_95178171.jpg",
+  "train": "dataset/FER2013/train/angry/Training_53661557.jpg",
+  "ncc": 0.9999996423721313,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_98810281.jpg",
+  "train": "dataset/FER2013/train/angry/Training_58059734.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_99012891.jpg",
+  "train": "dataset/FER2013/train/fear/Training_74428465.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PrivateTest_99901650.jpg",
+  "train": "dataset/FER2013/train/angry/Training_64909824.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_17410266.jpg",
+  "train": "dataset/FER2013/train/angry/Training_20583731.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_17986076.jpg",
+  "train": "dataset/FER2013/train/angry/Training_73355488.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_18087247.jpg",
+  "train": "dataset/FER2013/train/angry/Training_397587.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_18274972.jpg",
+  "train": "dataset/FER2013/train/angry/Training_3261533.jpg",
+  "ncc": 0.9999997615814209,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_21498023.jpg",
+  "train": "dataset/FER2013/train/angry/Training_47841216.jpg",
+  "ncc": 0.9995633363723755,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_24586863.jpg",
+  "train": "dataset/FER2013/train/angry/Training_19687209.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_30068238.jpg",
+  "train": "dataset/FER2013/train/angry/Training_31224947.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_31362928.jpg",
+  "train": "dataset/FER2013/train/angry/Training_25396368.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_34883128.jpg",
+  "train": "dataset/FER2013/train/angry/Training_25323093.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_37316865.jpg",
+  "train": "dataset/FER2013/train/angry/Training_17437121.jpg",
+  "ncc": 0.9808075428009033,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_37905989.jpg",
+  "train": "dataset/FER2013/train/angry/Training_36898065.jpg",
+  "ncc": 0.9973456263542175,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_46181567.jpg",
+  "train": "dataset/FER2013/train/angry/Training_94274064.jpg",
+  "ncc": 0.9707024693489075,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_4822332.jpg",
+  "train": "dataset/FER2013/train/angry/Training_75624538.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_48232878.jpg",
+  "train": "dataset/FER2013/train/angry/Training_58154605.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_49302808.jpg",
+  "train": "dataset/FER2013/train/angry/Training_78379622.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_51044199.jpg",
+  "train": "dataset/FER2013/train/angry/Training_71721732.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_54462619.jpg",
+  "train": "dataset/FER2013/train/angry/Training_94763859.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_5460494.jpg",
+  "train": "dataset/FER2013/train/angry/Training_33310801.jpg",
+  "ncc": 0.9644430875778198,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_57438507.jpg",
+  "train": "dataset/FER2013/train/angry/Training_29066246.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_57865005.jpg",
+  "train": "dataset/FER2013/train/angry/Training_57122674.jpg",
+  "ncc": 0.9683613777160645,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_59731058.jpg",
+  "train": "dataset/FER2013/train/angry/Training_3946595.jpg",
+  "ncc": 0.9995110034942627,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_62277373.jpg",
+  "train": "dataset/FER2013/train/angry/Training_36395815.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_63906265.jpg",
+  "train": "dataset/FER2013/train/angry/Training_27263765.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_65705281.jpg",
+  "train": "dataset/FER2013/train/sad/Training_4692293.jpg",
+  "ncc": 0.9587257504463196,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "sad"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_66950868.jpg",
+  "train": "dataset/FER2013/train/angry/Training_39549147.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_67411006.jpg",
+  "train": "dataset/FER2013/train/angry/Training_803556.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_69123222.jpg",
+  "train": "dataset/FER2013/train/angry/Training_28095251.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_69194031.jpg",
+  "train": "dataset/FER2013/train/angry/Training_32866418.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_74133311.jpg",
+  "train": "dataset/FER2013/train/angry/Training_16971260.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_74458895.jpg",
+  "train": "dataset/FER2013/train/angry/Training_94891631.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_78810808.jpg",
+  "train": "dataset/FER2013/train/angry/Training_67119079.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_84812303.jpg",
+  "train": "dataset/FER2013/train/angry/Training_23492125.jpg",
+  "ncc": 0.9894067049026489,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_85586711.jpg",
+  "train": "dataset/FER2013/train/angry/Training_27263765.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_87724897.jpg",
+  "train": "dataset/FER2013/train/angry/Training_52193451.jpg",
+  "ncc": 0.9999998211860657,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_87739948.jpg",
+  "train": "dataset/FER2013/train/angry/Training_67115638.jpg",
+  "ncc": 0.9547243118286133,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_91502575.jpg",
+  "train": "dataset/FER2013/train/angry/Training_35197279.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_939823.jpg",
+  "train": "dataset/FER2013/train/angry/Training_81089879.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_94398991.jpg",
+  "train": "dataset/FER2013/train/angry/Training_34843502.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/angry/PublicTest_96718734.jpg",
+  "train": "dataset/FER2013/train/angry/Training_48130684.jpg",
+  "ncc": 0.997227668762207,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "angry",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_29901781.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_16391066.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_36627671.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_63164084.jpg",
+  "ncc": 0.9622360467910767,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_36724992.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_8536264.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_40016880.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_21936703.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_4396496.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_58164415.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_46114477.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_12096769.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_4783181.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_13902995.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_52177909.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_60132107.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_53395751.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_46615143.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_60065393.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_93159835.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_60490187.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_9948239.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_62447860.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_87032685.jpg",
+  "ncc": 0.9680289626121521,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_71883356.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_41134076.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_79216084.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_23533665.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_85928336.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_46615143.jpg",
+  "ncc": 0.9773167371749878,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_88910113.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_73800560.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_89077668.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_17174181.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_98799539.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_17705855.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PrivateTest_99700775.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_11660541.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_1274561.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_12950225.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_16053137.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_11550217.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_1799001.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_15256337.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_1829684.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_48227146.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_2183494.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_33936842.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_35686619.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_1070239.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_39191720.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_42047667.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_41393563.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_34358742.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_43293519.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_34358742.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_57331986.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_37397798.jpg",
+  "ncc": 0.9751251935958862,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_67431170.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_46615143.jpg",
+  "ncc": 0.9532514810562134,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_67559665.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_20381848.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_67735286.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_62961152.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_75786377.jpg",
+  "train": "dataset/FER2013/train/angry/Training_92166104.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_75935933.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_31277732.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_84732279.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_59409463.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/disgust/PublicTest_86861373.jpg",
+  "train": "dataset/FER2013/train/disgust/Training_14124662.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "disgust",
+  "etq_train": "disgust"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_10254684.jpg",
+  "train": "dataset/FER2013/train/fear/Training_95354117.jpg",
+  "ncc": 0.9604915380477905,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_11761292.jpg",
+  "train": "dataset/FER2013/train/fear/Training_52706052.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_13163686.jpg",
+  "train": "dataset/FER2013/train/fear/Training_13292144.jpg",
+  "ncc": 0.9851982593536377,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_13502009.jpg",
+  "train": "dataset/FER2013/train/fear/Training_24383291.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_14661354.jpg",
+  "train": "dataset/FER2013/train/fear/Training_40931156.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_16341056.jpg",
+  "train": "dataset/FER2013/train/fear/Training_5352975.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_16765445.jpg",
+  "train": "dataset/FER2013/train/fear/Training_24938734.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_17558149.jpg",
+  "train": "dataset/FER2013/train/fear/Training_40126829.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_17591258.jpg",
+  "train": "dataset/FER2013/train/fear/Training_68007328.jpg",
+  "ncc": 0.9992867708206177,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_19126547.jpg",
+  "train": "dataset/FER2013/train/fear/Training_31528800.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_20881078.jpg",
+  "train": "dataset/FER2013/train/fear/Training_24738717.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_20999913.jpg",
+  "train": "dataset/FER2013/train/surprise/Training_32069005.jpg",
+  "ncc": 0.997831404209137,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "surprise"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_24272642.jpg",
+  "train": "dataset/FER2013/train/fear/Training_90499367.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_24680759.jpg",
+  "train": "dataset/FER2013/train/fear/Training_3441831.jpg",
+  "ncc": 0.9999997615814209,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_24828119.jpg",
+  "train": "dataset/FER2013/train/fear/Training_69251402.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_25410736.jpg",
+  "train": "dataset/FER2013/train/fear/Training_31841601.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_26726116.jpg",
+  "train": "dataset/FER2013/train/fear/Training_24738717.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_28370133.jpg",
+  "train": "dataset/FER2013/train/fear/Training_75385928.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_29140304.jpg",
+  "train": "dataset/FER2013/train/fear/Training_51119593.jpg",
+  "ncc": 0.9928410053253174,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_29356749.jpg",
+  "train": "dataset/FER2013/train/fear/Training_93990043.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_30636113.jpg",
+  "train": "dataset/FER2013/train/fear/Training_29428631.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_31995974.jpg",
+  "train": "dataset/FER2013/train/fear/Training_71834753.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_32816928.jpg",
+  "train": "dataset/FER2013/train/fear/Training_97942638.jpg",
+  "ncc": 0.9523493647575378,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_33051580.jpg",
+  "train": "dataset/FER2013/train/fear/Training_71848443.jpg",
+  "ncc": 0.9624087810516357,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_3388910.jpg",
+  "train": "dataset/FER2013/train/fear/Training_92800467.jpg",
+  "ncc": 0.999526858329773,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_34526396.jpg",
+  "train": "dataset/FER2013/train/fear/Training_94457323.jpg",
+  "ncc": 0.9708234071731567,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_3463701.jpg",
+  "train": "dataset/FER2013/train/fear/Training_3180360.jpg",
+  "ncc": 0.9904729127883911,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_36157636.jpg",
+  "train": "dataset/FER2013/train/fear/Training_99049934.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_36329908.jpg",
+  "train": "dataset/FER2013/train/sad/Training_15718018.jpg",
+  "ncc": 0.9693360328674316,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "sad"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_39022162.jpg",
+  "train": "dataset/FER2013/train/fear/Training_98004480.jpg",
+  "ncc": 0.9659382104873657,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_41023893.jpg",
+  "train": "dataset/FER2013/train/fear/Training_11138914.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_41804220.jpg",
+  "train": "dataset/FER2013/train/fear/Training_60666858.jpg",
+  "ncc": 0.9666155576705933,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_41808242.jpg",
+  "train": "dataset/FER2013/train/fear/Training_77152355.jpg",
+  "ncc": 0.9999997615814209,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_41948013.jpg",
+  "train": "dataset/FER2013/train/fear/Training_92970641.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_4212136.jpg",
+  "train": "dataset/FER2013/train/fear/Training_43974049.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_42512268.jpg",
+  "train": "dataset/FER2013/train/fear/Training_94512632.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_43292344.jpg",
+  "train": "dataset/FER2013/train/fear/Training_45486873.jpg",
+  "ncc": 0.955750048160553,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_45279602.jpg",
+  "train": "dataset/FER2013/train/fear/Training_2548858.jpg",
+  "ncc": 0.9516159892082214,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_45959215.jpg",
+  "train": "dataset/FER2013/train/fear/Training_42198912.jpg",
+  "ncc": 0.9757667183876038,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_4712911.jpg",
+  "train": "dataset/FER2013/train/fear/Training_26544341.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_48624952.jpg",
+  "train": "dataset/FER2013/train/fear/Training_52609889.jpg",
+  "ncc": 0.9825711250305176,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_49249671.jpg",
+  "train": "dataset/FER2013/train/fear/Training_6314771.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_51684471.jpg",
+  "train": "dataset/FER2013/train/angry/Training_78541400.jpg",
+  "ncc": 0.9977843761444092,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_52989177.jpg",
+  "train": "dataset/FER2013/train/fear/Training_74786599.jpg",
+  "ncc": 0.9999997019767761,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_53457002.jpg",
+  "train": "dataset/FER2013/train/fear/Training_64417674.jpg",
+  "ncc": 0.9789614677429199,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_53634197.jpg",
+  "train": "dataset/FER2013/train/fear/Training_36890614.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_54447519.jpg",
+  "train": "dataset/FER2013/train/fear/Training_17927733.jpg",
+  "ncc": 0.9966188073158264,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_56783023.jpg",
+  "train": "dataset/FER2013/train/fear/Training_12796432.jpg",
+  "ncc": 0.9898598790168762,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_58648717.jpg",
+  "train": "dataset/FER2013/train/fear/Training_24752846.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_62815274.jpg",
+  "train": "dataset/FER2013/train/fear/Training_78793983.jpg",
+  "ncc": 0.9622547626495361,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_63034657.jpg",
+  "train": "dataset/FER2013/train/angry/Training_7193527.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_64401162.jpg",
+  "train": "dataset/FER2013/train/fear/Training_31622424.jpg",
+  "ncc": 0.9953844547271729,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_64598096.jpg",
+  "train": "dataset/FER2013/train/fear/Training_36864013.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_64708216.jpg",
+  "train": "dataset/FER2013/train/fear/Training_51666410.jpg",
+  "ncc": 0.9949905872344971,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_64966813.jpg",
+  "train": "dataset/FER2013/train/fear/Training_70842347.jpg",
+  "ncc": 0.9816813468933105,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_65386655.jpg",
+  "train": "dataset/FER2013/train/fear/Training_82912971.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_66301202.jpg",
+  "train": "dataset/FER2013/train/fear/Training_80538316.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_67894443.jpg",
+  "train": "dataset/FER2013/train/angry/Training_59827461.jpg",
+  "ncc": 0.989814281463623,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_67927709.jpg",
+  "train": "dataset/FER2013/train/fear/Training_77963861.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_68411791.jpg",
+  "train": "dataset/FER2013/train/sad/Training_30349595.jpg",
+  "ncc": 0.9518918991088867,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "sad"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_71959086.jpg",
+  "train": "dataset/FER2013/train/fear/Training_22743028.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_74129495.jpg",
+  "train": "dataset/FER2013/train/fear/Training_3816810.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_75650502.jpg",
+  "train": "dataset/FER2013/train/fear/Training_13874234.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_76316786.jpg",
+  "train": "dataset/FER2013/train/fear/Training_90684260.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_77376157.jpg",
+  "train": "dataset/FER2013/train/fear/Training_82449946.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_77928280.jpg",
+  "train": "dataset/FER2013/train/fear/Training_33075662.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_79439917.jpg",
+  "train": "dataset/FER2013/train/fear/Training_49866215.jpg",
+  "ncc": 0.9771227240562439,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_80228315.jpg",
+  "train": "dataset/FER2013/train/fear/Training_89777169.jpg",
+  "ncc": 0.9572736024856567,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_81177182.jpg",
+  "train": "dataset/FER2013/train/fear/Training_46226593.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_82149321.jpg",
+  "train": "dataset/FER2013/train/fear/Training_90717505.jpg",
+  "ncc": 0.9540097713470459,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_8313241.jpg",
+  "train": "dataset/FER2013/train/fear/Training_1040092.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_83921799.jpg",
+  "train": "dataset/FER2013/train/fear/Training_24738717.jpg",
+  "ncc": 0.950047492980957,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_86207902.jpg",
+  "train": "dataset/FER2013/train/fear/Training_42181380.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_8831137.jpg",
+  "train": "dataset/FER2013/train/fear/Training_24738717.jpg",
+  "ncc": 0.950047492980957,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_88816412.jpg",
+  "train": "dataset/FER2013/train/fear/Training_67568590.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_902573.jpg",
+  "train": "dataset/FER2013/train/fear/Training_22948635.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_90613028.jpg",
+  "train": "dataset/FER2013/train/fear/Training_1791051.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_91228271.jpg",
+  "train": "dataset/FER2013/train/fear/Training_4223314.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_95415765.jpg",
+  "train": "dataset/FER2013/train/fear/Training_80408686.jpg",
+  "ncc": 0.9997578859329224,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PrivateTest_99936598.jpg",
+  "train": "dataset/FER2013/train/fear/Training_93097760.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_11980817.jpg",
+  "train": "dataset/FER2013/train/fear/Training_20205383.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_14562440.jpg",
+  "train": "dataset/FER2013/train/fear/Training_22249127.jpg",
+  "ncc": 0.9562933444976807,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_15468267.jpg",
+  "train": "dataset/FER2013/train/fear/Training_33939919.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_15513858.jpg",
+  "train": "dataset/FER2013/train/fear/Training_61833950.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_17144661.jpg",
+  "train": "dataset/FER2013/train/fear/Training_68593351.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_20506001.jpg",
+  "train": "dataset/FER2013/train/angry/Training_13919685.jpg",
+  "ncc": 0.9600299596786499,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_21139848.jpg",
+  "train": "dataset/FER2013/train/fear/Training_63558847.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_21354785.jpg",
+  "train": "dataset/FER2013/train/fear/Training_48938052.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_21789246.jpg",
+  "train": "dataset/FER2013/train/fear/Training_61572347.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_21790970.jpg",
+  "train": "dataset/FER2013/train/fear/Training_89096197.jpg",
+  "ncc": 0.9988327026367188,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_23835267.jpg",
+  "train": "dataset/FER2013/train/fear/Training_21311958.jpg",
+  "ncc": 0.958441972732544,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_24421404.jpg",
+  "train": "dataset/FER2013/train/fear/Training_93005255.jpg",
+  "ncc": 0.9525884389877319,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_26755252.jpg",
+  "train": "dataset/FER2013/train/fear/Training_77086305.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_28361451.jpg",
+  "train": "dataset/FER2013/train/fear/Training_37238169.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_34231050.jpg",
+  "train": "dataset/FER2013/train/fear/Training_6000078.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_35942707.jpg",
+  "train": "dataset/FER2013/train/sad/Training_75937447.jpg",
+  "ncc": 0.9888055324554443,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "sad"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_36552677.jpg",
+  "train": "dataset/FER2013/train/fear/Training_21461103.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_3858920.jpg",
+  "train": "dataset/FER2013/train/fear/Training_9099503.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_41751585.jpg",
+  "train": "dataset/FER2013/train/fear/Training_7323987.jpg",
+  "ncc": 0.9668529629707336,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_44233912.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_38757141.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_44296746.jpg",
+  "train": "dataset/FER2013/train/fear/Training_63615840.jpg",
+  "ncc": 0.9721137285232544,
+  "hamming": 10.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_47196221.jpg",
+  "train": "dataset/FER2013/train/fear/Training_66316008.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_48043281.jpg",
+  "train": "dataset/FER2013/train/fear/Training_29428631.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_52400353.jpg",
+  "train": "dataset/FER2013/train/fear/Training_25607431.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_52415675.jpg",
+  "train": "dataset/FER2013/train/fear/Training_14129539.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_52543058.jpg",
+  "train": "dataset/FER2013/train/fear/Training_52694550.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_54035618.jpg",
+  "train": "dataset/FER2013/train/fear/Training_93032276.jpg",
+  "ncc": 0.9571161866188049,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_54050404.jpg",
+  "train": "dataset/FER2013/train/angry/Training_25283800.jpg",
+  "ncc": 0.9652194380760193,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_55137844.jpg",
+  "train": "dataset/FER2013/train/fear/Training_6149980.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_57613550.jpg",
+  "train": "dataset/FER2013/train/fear/Training_20454747.jpg",
+  "ncc": 0.9686925411224365,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_58142779.jpg",
+  "train": "dataset/FER2013/train/fear/Training_96879598.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_58337832.jpg",
+  "train": "dataset/FER2013/train/fear/Training_65136110.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_58613885.jpg",
+  "train": "dataset/FER2013/train/fear/Training_35694833.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_60116868.jpg",
+  "train": "dataset/FER2013/train/fear/Training_46274477.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_60377876.jpg",
+  "train": "dataset/FER2013/train/surprise/Training_32113295.jpg",
+  "ncc": 0.9647626876831055,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "surprise"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_61582364.jpg",
+  "train": "dataset/FER2013/train/fear/Training_66355016.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_61791922.jpg",
+  "train": "dataset/FER2013/train/fear/Training_38917810.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_63159695.jpg",
+  "train": "dataset/FER2013/train/fear/Training_76630488.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_64928275.jpg",
+  "train": "dataset/FER2013/train/fear/Training_31650099.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_65784448.jpg",
+  "train": "dataset/FER2013/train/fear/Training_18311268.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_71693971.jpg",
+  "train": "dataset/FER2013/train/fear/Training_98547503.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_71733747.jpg",
+  "train": "dataset/FER2013/train/fear/Training_3766457.jpg",
+  "ncc": 0.9740849733352661,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_72420658.jpg",
+  "train": "dataset/FER2013/train/fear/Training_39236568.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_72433846.jpg",
+  "train": "dataset/FER2013/train/fear/Training_45265549.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_72816882.jpg",
+  "train": "dataset/FER2013/train/fear/Training_27746315.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_74893406.jpg",
+  "train": "dataset/FER2013/train/fear/Training_49652196.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_77228617.jpg",
+  "train": "dataset/FER2013/train/fear/Training_69812475.jpg",
+  "ncc": 0.9569014310836792,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_78036016.jpg",
+  "train": "dataset/FER2013/train/surprise/Training_9419936.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "surprise"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_78766606.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_87873758.jpg",
+  "ncc": 0.9739878177642822,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_80947140.jpg",
+  "train": "dataset/FER2013/train/fear/Training_53513185.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_81745978.jpg",
+  "train": "dataset/FER2013/train/fear/Training_11258985.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_82140859.jpg",
+  "train": "dataset/FER2013/train/fear/Training_19423641.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_83801080.jpg",
+  "train": "dataset/FER2013/train/fear/Training_38502269.jpg",
+  "ncc": 0.9999997615814209,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_83801776.jpg",
+  "train": "dataset/FER2013/train/fear/Training_62262669.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_86498201.jpg",
+  "train": "dataset/FER2013/train/fear/Training_33531102.jpg",
+  "ncc": 0.9786626696586609,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_87067478.jpg",
+  "train": "dataset/FER2013/train/fear/Training_58979675.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_87266057.jpg",
+  "train": "dataset/FER2013/train/fear/Training_59316731.jpg",
+  "ncc": 0.9628778696060181,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_91481838.jpg",
+  "train": "dataset/FER2013/train/fear/Training_18698657.jpg",
+  "ncc": 0.9654943943023682,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_92531956.jpg",
+  "train": "dataset/FER2013/train/fear/Training_88791820.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_92576393.jpg",
+  "train": "dataset/FER2013/train/fear/Training_69334745.jpg",
+  "ncc": 0.9567798376083374,
+  "hamming": 8.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_93211854.jpg",
+  "train": "dataset/FER2013/train/fear/Training_1549498.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_93669392.jpg",
+  "train": "dataset/FER2013/train/fear/Training_20032846.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_94992549.jpg",
+  "train": "dataset/FER2013/train/fear/Training_1549498.jpg",
+  "ncc": 0.9625208377838135,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_9506885.jpg",
+  "train": "dataset/FER2013/train/fear/Training_95182108.jpg",
+  "ncc": 0.9691752195358276,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_95508061.jpg",
+  "train": "dataset/FER2013/train/fear/Training_27746315.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_97108933.jpg",
+  "train": "dataset/FER2013/train/angry/Training_25413066.jpg",
+  "ncc": 0.9993908405303955,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "angry"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_97223667.jpg",
+  "train": "dataset/FER2013/train/fear/Training_27071074.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_98773801.jpg",
+  "train": "dataset/FER2013/train/fear/Training_18468584.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/fear/PublicTest_99053302.jpg",
+  "train": "dataset/FER2013/train/fear/Training_7953021.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "fear",
+  "etq_train": "fear"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_10077120.jpg",
+  "train": "dataset/FER2013/train/happy/Training_28002748.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_14568181.jpg",
+  "train": "dataset/FER2013/train/happy/Training_74071611.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_16894784.jpg",
+  "train": "dataset/FER2013/train/happy/Training_25091675.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_22929697.jpg",
+  "train": "dataset/FER2013/train/happy/Training_41443739.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_26956718.jpg",
+  "train": "dataset/FER2013/train/happy/Training_60318973.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_27200809.jpg",
+  "train": "dataset/FER2013/train/happy/Training_81464344.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_33247259.jpg",
+  "train": "dataset/FER2013/train/happy/Training_89445312.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_33333311.jpg",
+  "train": "dataset/FER2013/train/happy/Training_94157753.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_34615392.jpg",
+  "train": "dataset/FER2013/train/happy/Training_52261766.jpg",
+  "ncc": 0.9847263097763062,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_35154145.jpg",
+  "train": "dataset/FER2013/train/happy/Training_85649903.jpg",
+  "ncc": 0.9657832980155945,
+  "hamming": 10.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_3783569.jpg",
+  "train": "dataset/FER2013/train/happy/Training_45439091.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_4014756.jpg",
+  "train": "dataset/FER2013/train/happy/Training_73417491.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_44119689.jpg",
+  "train": "dataset/FER2013/train/happy/Training_5933111.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_49985241.jpg",
+  "train": "dataset/FER2013/train/happy/Training_90330258.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_51718636.jpg",
+  "train": "dataset/FER2013/train/happy/Training_1900051.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_52181196.jpg",
+  "train": "dataset/FER2013/train/happy/Training_39875426.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_52743340.jpg",
+  "train": "dataset/FER2013/train/happy/Training_71252302.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_54646331.jpg",
+  "train": "dataset/FER2013/train/happy/Training_99709257.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_55497947.jpg",
+  "train": "dataset/FER2013/train/surprise/Training_37971470.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "surprise"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_60253779.jpg",
+  "train": "dataset/FER2013/train/happy/Training_66711235.jpg",
+  "ncc": 0.9999998211860657,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_70007495.jpg",
+  "train": "dataset/FER2013/train/happy/Training_84388104.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_72035874.jpg",
+  "train": "dataset/FER2013/train/happy/Training_25986994.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_73887528.jpg",
+  "train": "dataset/FER2013/train/surprise/Training_92638202.jpg",
+  "ncc": 0.9988439679145813,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "surprise"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_75600645.jpg",
+  "train": "dataset/FER2013/train/happy/Training_51516861.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_76716282.jpg",
+  "train": "dataset/FER2013/train/happy/Training_37714635.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_79186661.jpg",
+  "train": "dataset/FER2013/train/happy/Training_79120068.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_87502081.jpg",
+  "train": "dataset/FER2013/train/happy/Training_17453258.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_89186336.jpg",
+  "train": "dataset/FER2013/train/happy/Training_54067651.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_94020734.jpg",
+  "train": "dataset/FER2013/train/happy/Training_88319382.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_94181840.jpg",
+  "train": "dataset/FER2013/train/happy/Training_43962024.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PrivateTest_94603915.jpg",
+  "train": "dataset/FER2013/train/happy/Training_71327073.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_13280750.jpg",
+  "train": "dataset/FER2013/train/happy/Training_52416766.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_13648674.jpg",
+  "train": "dataset/FER2013/train/happy/Training_22116956.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_16898559.jpg",
+  "train": "dataset/FER2013/train/happy/Training_80095764.jpg",
+  "ncc": 0.958321750164032,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_17071643.jpg",
+  "train": "dataset/FER2013/train/happy/Training_19950700.jpg",
+  "ncc": 0.9500364065170288,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_18496904.jpg",
+  "train": "dataset/FER2013/train/happy/Training_94370843.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_22445711.jpg",
+  "train": "dataset/FER2013/train/happy/Training_42629702.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_22477942.jpg",
+  "train": "dataset/FER2013/train/happy/Training_87721298.jpg",
+  "ncc": 0.9848176836967468,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_2337656.jpg",
+  "train": "dataset/FER2013/train/happy/Training_81913976.jpg",
+  "ncc": 0.9999997615814209,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_24659187.jpg",
+  "train": "dataset/FER2013/train/happy/Training_25269203.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_34820323.jpg",
+  "train": "dataset/FER2013/train/happy/Training_47307735.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_36823992.jpg",
+  "train": "dataset/FER2013/train/happy/Training_83811758.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_37570229.jpg",
+  "train": "dataset/FER2013/train/happy/Training_14963296.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_42518134.jpg",
+  "train": "dataset/FER2013/train/happy/Training_51604874.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_4325988.jpg",
+  "train": "dataset/FER2013/train/happy/Training_37596055.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_44694203.jpg",
+  "train": "dataset/FER2013/train/happy/Training_97903432.jpg",
+  "ncc": 0.9502306580543518,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_45911168.jpg",
+  "train": "dataset/FER2013/train/happy/Training_75539869.jpg",
+  "ncc": 0.9686598777770996,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_46945921.jpg",
+  "train": "dataset/FER2013/train/happy/Training_6129484.jpg",
+  "ncc": 0.9757498502731323,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_47396062.jpg",
+  "train": "dataset/FER2013/train/happy/Training_42665276.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_51418951.jpg",
+  "train": "dataset/FER2013/train/happy/Training_50750820.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_56321010.jpg",
+  "train": "dataset/FER2013/train/happy/Training_32520542.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_612835.jpg",
+  "train": "dataset/FER2013/train/happy/Training_67827757.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_64945856.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_7776648.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_68735258.jpg",
+  "train": "dataset/FER2013/train/happy/Training_29606960.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_6945961.jpg",
+  "train": "dataset/FER2013/train/happy/Training_35018702.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_70347145.jpg",
+  "train": "dataset/FER2013/train/happy/Training_31321721.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_7087310.jpg",
+  "train": "dataset/FER2013/train/happy/Training_25986994.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_78110412.jpg",
+  "train": "dataset/FER2013/train/happy/Training_8417334.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_80028662.jpg",
+  "train": "dataset/FER2013/train/happy/Training_95463557.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_80609952.jpg",
+  "train": "dataset/FER2013/train/happy/Training_63816018.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_82127741.jpg",
+  "train": "dataset/FER2013/train/happy/Training_48552035.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_93250546.jpg",
+  "train": "dataset/FER2013/train/happy/Training_15206510.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_94893.jpg",
+  "train": "dataset/FER2013/train/happy/Training_5119485.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_97435785.jpg",
+  "train": "dataset/FER2013/train/happy/Training_35852067.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_98594654.jpg",
+  "train": "dataset/FER2013/train/happy/Training_9229492.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/happy/PublicTest_99626406.jpg",
+  "train": "dataset/FER2013/train/happy/Training_20208912.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "happy",
+  "etq_train": "happy"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_10767287.jpg",
+  "train": "dataset/FER2013/train/sad/Training_80348614.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "sad"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_14408476.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_48478631.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_18885324.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_11164844.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_22978039.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_37936845.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_23717683.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_51175172.jpg",
+  "ncc": 1.000000238418579,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_2409840.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_65718368.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_26814656.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_14935913.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_29485277.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_39971217.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_33220061.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_75218992.jpg",
+  "ncc": 0.9636088013648987,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_38800045.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_47880233.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_46022583.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_93758070.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_47745289.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_81835869.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_4839532.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_4273818.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_48407794.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_9220409.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_49015003.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_34882361.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_5499238.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_45058300.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_55569991.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_20392143.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_57248504.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_86862851.jpg",
+  "ncc": 0.9859763383865356,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_61767158.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_35239266.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_67177661.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_76328121.jpg",
+  "ncc": 0.9560917615890503,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_69933453.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_98985854.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_70002587.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_12099851.jpg",
+  "ncc": 0.9631677269935608,
+  "hamming": 8.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_73643339.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_42649317.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_74646242.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_81211095.jpg",
+  "ncc": 0.989314079284668,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_76364090.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_79639560.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_77267942.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_85085941.jpg",
+  "ncc": 0.9507545232772827,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_78090705.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_93962532.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_78373198.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_73166058.jpg",
+  "ncc": 0.9501036405563354,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_80332095.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_84872510.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_82519770.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_60618199.jpg",
+  "ncc": 0.95096755027771,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_8503805.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_64004532.jpg",
+  "ncc": 0.9782233238220215,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_88902484.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_39316713.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_90059606.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_21086399.jpg",
+  "ncc": 0.9642735719680786,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_90400971.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_17066824.jpg",
+  "ncc": 0.9579397439956665,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_96531962.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_65097759.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PrivateTest_9995080.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_15104824.jpg",
+  "ncc": 0.9999998807907104,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_11939741.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_87933941.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_1492943.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_4515153.jpg",
+  "ncc": 1.0000001192092896,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_15581038.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_2680328.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_18382637.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_21355365.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_21312247.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_48150900.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_21955065.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_88872556.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_26979925.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_84872510.jpg",
+  "ncc": 0.9734707474708557,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_33602850.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_56912441.jpg",
+  "ncc": 0.9594047665596008,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_3762401.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_86862851.jpg",
+  "ncc": 0.9859763383865356,
+  "hamming": 2.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_4168105.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_37936845.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_44836790.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_76328121.jpg",
+  "ncc": 0.9726582765579224,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_45397697.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_44730165.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_47436339.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_86670247.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_47800884.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_4174926.jpg",
+  "ncc": 0.9516526460647583,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_49816149.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_50637708.jpg",
+  "ncc": 0.9519529342651367,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_50829889.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_49177150.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_53746155.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_61936611.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_55521436.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_32453389.jpg",
+  "ncc": 0.9999997615814209,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_59837541.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_88917825.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_61295836.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_3347838.jpg",
+  "ncc": 1.0,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_71706318.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_53071098.jpg",
+  "ncc": 0.9505339860916138,
+  "hamming": 6.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_81566084.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_75173563.jpg",
+  "ncc": 0.976082444190979,
+  "hamming": 4.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ },
+ {
+  "test": "dataset/FER2013/test/neutral/PublicTest_86872627.jpg",
+  "train": "dataset/FER2013/train/neutral/Training_23673434.jpg",
+  "ncc": 0.9999999403953552,
+  "hamming": 0.0,
+  "jeu_test": "FER2013",
+  "jeu_train": "FER2013",
+  "etq_test": "neutral",
+  "etq_train": "neutral"
+ }
+]

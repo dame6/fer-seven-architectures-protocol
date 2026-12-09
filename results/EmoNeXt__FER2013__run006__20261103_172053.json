@@ -1,0 +1,95 @@
+{
+  "model": "EmoNeXt",
+  "dataset": "FER2013",
+  "run_number": 6,
+  "timestamp": "20261103_172053",
+  "seed": 2003,
+  "epochs": 20,
+  "minutes": 854.6409698963165,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 72.26246865422124,
+  "f1_macro": 70.86389478429281,
+  "f1_weighted": 72.16081351657752,
+  "confusion_matrix": [
+    [
+      629,
+      19,
+      88,
+      25,
+      70,
+      115,
+      12
+    ],
+    [
+      17,
+      79,
+      5,
+      4,
+      2,
+      4,
+      0
+    ],
+    [
+      97,
+      7,
+      571,
+      16,
+      83,
+      183,
+      67
+    ],
+    [
+      26,
+      1,
+      16,
+      1597,
+      67,
+      27,
+      40
+    ],
+    [
+      59,
+      1,
+      71,
+      75,
+      858,
+      153,
+      16
+    ],
+    [
+      109,
+      5,
+      156,
+      40,
+      179,
+      745,
+      13
+    ],
+    [
+      14,
+      1,
+      60,
+      32,
+      7,
+      9,
+      708
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "trained_on": "combined",
+    "eval_transform": "val_transform (center crop, sans TenCrop)",
+    "model_size": "tiny",
+    "in_22k": true,
+    "batch_size": 16
+  }
+}

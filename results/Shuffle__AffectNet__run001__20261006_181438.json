@@ -1,0 +1,114 @@
+{
+  "model": "Shuffle",
+  "dataset": "AffectNet",
+  "run_number": 1,
+  "timestamp": "20261006_181438",
+  "seed": 2001,
+  "epochs": 20,
+  "minutes": 46.92664089997609,
+  "num_classes": 8,
+  "class_names": [
+    "angry",
+    "contempt",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 68.26009092161455,
+  "f1_macro": 64.27831957626292,
+  "f1_weighted": 67.15471691266532,
+  "confusion_matrix": [
+    [
+      787,
+      140,
+      230,
+      73,
+      0,
+      0,
+      373,
+      115
+    ],
+    [
+      64,
+      875,
+      38,
+      9,
+      19,
+      73,
+      140,
+      94
+    ],
+    [
+      199,
+      89,
+      547,
+      54,
+      15,
+      32,
+      221,
+      91
+    ],
+    [
+      81,
+      41,
+      72,
+      734,
+      0,
+      0,
+      295,
+      441
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      2436,
+      266,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      95,
+      2272,
+      0,
+      0
+    ],
+    [
+      44,
+      68,
+      33,
+      35,
+      0,
+      0,
+      1347,
+      57
+    ],
+    [
+      33,
+      86,
+      27,
+      162,
+      43,
+      533,
+      124,
+      912
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "selection": "validation",
+    "best_epoch": 18,
+    "best_val_accuracy": 72.19118559900683,
+    "val_fraction": 0.1,
+    "batch_size": 32,
+    "device": "mps"
+  }
+}

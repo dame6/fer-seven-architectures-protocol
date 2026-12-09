@@ -1,0 +1,95 @@
+{
+  "model": "ResEmoteNet",
+  "dataset": "RafDB",
+  "run_number": 6,
+  "timestamp": "20261016_074938",
+  "seed": 2003,
+  "epochs": 80,
+  "minutes": 371.49381612936656,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 77.8031290743155,
+  "f1_macro": 68.81723954374147,
+  "f1_weighted": 77.75131792383289,
+  "confusion_matrix": [
+    [
+      120,
+      6,
+      5,
+      10,
+      9,
+      6,
+      6
+    ],
+    [
+      17,
+      60,
+      4,
+      13,
+      30,
+      28,
+      8
+    ],
+    [
+      3,
+      2,
+      41,
+      5,
+      2,
+      11,
+      10
+    ],
+    [
+      12,
+      8,
+      4,
+      1058,
+      62,
+      29,
+      12
+    ],
+    [
+      4,
+      21,
+      2,
+      24,
+      468,
+      130,
+      31
+    ],
+    [
+      7,
+      11,
+      7,
+      26,
+      49,
+      378,
+      0
+    ],
+    [
+      7,
+      3,
+      17,
+      6,
+      23,
+      11,
+      262
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "trained_on": "combined",
+    "epochs_run": 46,
+    "combined_train_size": 49976,
+    "test_images_used": 3068,
+    "dropped_test_classes": []
+  }
+}

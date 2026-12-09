@@ -1,0 +1,32 @@
+{
+  "FER2013": {
+    "train": 28709,
+    "test": 7178,
+    "test_avec_copie_exacte_dans_train": 568,
+    "part_%": 7.91,
+    "meme_etiquette": 552,
+    "etiquette_differente": 16,
+    "copies_internes_test": 86,
+    "copies_internes_train": 1236
+  },
+  "RAF-DB": {
+    "train": 12271,
+    "test": 3068,
+    "test_avec_copie_exacte_dans_train": 0,
+    "part_%": 0.0,
+    "meme_etiquette": 0,
+    "etiquette_differente": 0,
+    "copies_internes_test": 1,
+    "copies_internes_train": 2
+  },
+  "AffectNet": {
+    "train": 16108,
+    "test": 14518,
+    "test_avec_copie_exacte_dans_train": 1688,
+    "part_%": 11.63,
+    "meme_etiquette": 1671,
+    "etiquette_differente": 17,
+    "copies_internes_test": 75,
+    "copies_internes_train": 118
+  }
+}

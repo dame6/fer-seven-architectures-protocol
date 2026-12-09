@@ -1,0 +1,89 @@
+{
+  "n_images": {
+    "FER2013 train": 28709,
+    "FER2013 test": 7178,
+    "RAF-DB train": 12271,
+    "RAF-DB test": 3068,
+    "AffectNet train": 16108,
+    "AffectNet test": 14518
+  },
+  "seuils": {
+    "hamming": 10,
+    "ncc": 0.95
+  },
+  "resultats": {
+    "test FER2013 vs train du meme jeu": {
+      "n_test": 7178,
+      "doublons_exacts_md5": 568,
+      "candidats_phash": 2365,
+      "quasi_doublons_verifies": 738,
+      "part_%": 10.28,
+      "meme_etiquette": 688
+    },
+    "test FER2013 vs train combine (3 jeux)": {
+      "n_test": 7178,
+      "doublons_exacts_md5": 568,
+      "candidats_phash": 2596,
+      "quasi_doublons_verifies": 738,
+      "part_%": 10.28,
+      "meme_etiquette": 688
+    },
+    "test FER2013 vs train combine, autres jeux seulement": {
+      "n_test": 7178,
+      "doublons_exacts_md5": 0,
+      "candidats_phash": 593,
+      "quasi_doublons_verifies": 0,
+      "part_%": 0.0,
+      "meme_etiquette": 0
+    },
+    "test RAF-DB vs train du meme jeu": {
+      "n_test": 3068,
+      "doublons_exacts_md5": 0,
+      "candidats_phash": 1173,
+      "quasi_doublons_verifies": 38,
+      "part_%": 1.24,
+      "meme_etiquette": 38
+    },
+    "test RAF-DB vs train combine (3 jeux)": {
+      "n_test": 3068,
+      "doublons_exacts_md5": 0,
+      "candidats_phash": 1257,
+      "quasi_doublons_verifies": 38,
+      "part_%": 1.24,
+      "meme_etiquette": 38
+    },
+    "test RAF-DB vs train combine, autres jeux seulement": {
+      "n_test": 3068,
+      "doublons_exacts_md5": 0,
+      "candidats_phash": 244,
+      "quasi_doublons_verifies": 0,
+      "part_%": 0.0,
+      "meme_etiquette": 0
+    },
+    "test AffectNet vs train du meme jeu": {
+      "n_test": 14518,
+      "doublons_exacts_md5": 1688,
+      "candidats_phash": 4705,
+      "quasi_doublons_verifies": 1991,
+      "part_%": 13.71,
+      "meme_etiquette": 1886
+    },
+    "test AffectNet vs train combine (3 jeux)": {
+      "n_test": 14518,
+      "doublons_exacts_md5": 1683,
+      "candidats_phash": 5011,
+      "quasi_doublons_verifies": 1979,
+      "part_%": 13.63,
+      "meme_etiquette": 1875
+    },
+    "test AffectNet vs train combine, autres jeux seulement": {
+      "n_test": 14518,
+      "doublons_exacts_md5": 0,
+      "candidats_phash": 1212,
+      "quasi_doublons_verifies": 5,
+      "part_%": 0.03,
+      "meme_etiquette": 3
+    }
+  },
+  "temps_s": 11
+}

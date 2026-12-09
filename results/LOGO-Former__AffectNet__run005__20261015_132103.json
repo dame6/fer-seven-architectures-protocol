@@ -1,0 +1,114 @@
+{
+  "model": "LOGO-Former",
+  "dataset": "AffectNet",
+  "run_number": 5,
+  "timestamp": "20261015_132103",
+  "seed": 2003,
+  "epochs": 10,
+  "minutes": 74.28946416378021,
+  "num_classes": 8,
+  "class_names": [
+    "angry",
+    "contempt",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 68.41851494696239,
+  "f1_macro": 64.3382829389336,
+  "f1_weighted": 67.27568441893574,
+  "confusion_matrix": [
+    [
+      854,
+      95,
+      247,
+      93,
+      1,
+      3,
+      340,
+      85
+    ],
+    [
+      93,
+      790,
+      64,
+      18,
+      29,
+      65,
+      161,
+      92
+    ],
+    [
+      186,
+      61,
+      579,
+      81,
+      20,
+      29,
+      218,
+      74
+    ],
+    [
+      90,
+      28,
+      97,
+      760,
+      0,
+      0,
+      300,
+      389
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2537,
+      167,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      141,
+      2222,
+      3,
+      0
+    ],
+    [
+      62,
+      24,
+      44,
+      44,
+      0,
+      1,
+      1370,
+      39
+    ],
+    [
+      46,
+      67,
+      45,
+      201,
+      75,
+      493,
+      172,
+      821
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "selection": "validation",
+    "best_epoch": 8,
+    "best_val_accuracy": 70.45313469894475,
+    "val_fraction": 0.1,
+    "batch_size": 16,
+    "device": "mps"
+  }
+}

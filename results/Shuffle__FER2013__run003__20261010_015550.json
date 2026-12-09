@@ -1,0 +1,96 @@
+{
+  "model": "Shuffle",
+  "dataset": "FER2013",
+  "run_number": 3,
+  "timestamp": "20261010_015550",
+  "seed": 2002,
+  "epochs": 20,
+  "minutes": 73.25535023212433,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 67.51184173864586,
+  "f1_macro": 63.57851763013205,
+  "f1_weighted": 67.18008529533121,
+  "confusion_matrix": [
+    [
+      563,
+      23,
+      102,
+      42,
+      87,
+      121,
+      20
+    ],
+    [
+      27,
+      49,
+      15,
+      5,
+      1,
+      12,
+      2
+    ],
+    [
+      104,
+      5,
+      490,
+      31,
+      117,
+      176,
+      101
+    ],
+    [
+      30,
+      0,
+      25,
+      1576,
+      74,
+      30,
+      39
+    ],
+    [
+      71,
+      3,
+      70,
+      95,
+      836,
+      136,
+      22
+    ],
+    [
+      124,
+      3,
+      162,
+      56,
+      215,
+      669,
+      18
+    ],
+    [
+      12,
+      2,
+      74,
+      45,
+      25,
+      10,
+      663
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "selection": "validation",
+    "best_epoch": 19,
+    "best_val_accuracy": 68.66295264623955,
+    "val_fraction": 0.1,
+    "batch_size": 32,
+    "device": "mps"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "model": "ResidualMaskingNetwork",
+  "dataset": "affectnet",
+  "run_number": 3,
+  "timestamp": "20261114_215723",
+  "seed": 2003,
+  "epochs": 20,
+  "minutes": null,
+  "num_classes": 8,
+  "class_names": [
+    "angry",
+    "contempt",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 71.35969141755064,
+  "f1_macro": 67.69246871323512,
+  "f1_weighted": 70.19822230757816,
+  "confusion_matrix": [
+    [
+      903,
+      137,
+      200,
+      91,
+      4,
+      7,
+      272,
+      104
+    ],
+    [
+      82,
+      868,
+      41,
+      12,
+      38,
+      65,
+      103,
+      103
+    ],
+    [
+      198,
+      81,
+      606,
+      59,
+      21,
+      32,
+      169,
+      82
+    ],
+    [
+      83,
+      34,
+      83,
+      805,
+      0,
+      3,
+      225,
+      431
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      2539,
+      164,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      131,
+      2236,
+      1,
+      0
+    ],
+    [
+      32,
+      25,
+      16,
+      22,
+      0,
+      3,
+      1466,
+      20
+    ],
+    [
+      32,
+      71,
+      23,
+      169,
+      78,
+      495,
+      115,
+      937
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "batch_size": 16,
+    "imagenet_backbone": true,
+    "device": "mps"
+  }
+}

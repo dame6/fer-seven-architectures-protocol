@@ -1,0 +1,97 @@
+{
+  "model": "MSSTNet",
+  "dataset": "FER2013",
+  "run_number": 5,
+  "timestamp": "20261016_121018",
+  "seed": 2003,
+  "epochs": 9,
+  "minutes": 259.9609405994415,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 68.04123711340206,
+  "f1_macro": 66.20739965825466,
+  "f1_weighted": 68.13448728625139,
+  "confusion_matrix": [
+    [
+      595,
+      20,
+      101,
+      26,
+      71,
+      131,
+      14
+    ],
+    [
+      27,
+      64,
+      4,
+      2,
+      3,
+      10,
+      1
+    ],
+    [
+      120,
+      4,
+      526,
+      19,
+      94,
+      201,
+      60
+    ],
+    [
+      45,
+      1,
+      31,
+      1535,
+      88,
+      37,
+      37
+    ],
+    [
+      78,
+      1,
+      76,
+      71,
+      798,
+      185,
+      24
+    ],
+    [
+      150,
+      1,
+      150,
+      49,
+      177,
+      705,
+      15
+    ],
+    [
+      26,
+      1,
+      77,
+      30,
+      17,
+      19,
+      661
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "selection": "validation",
+    "best_epoch": 9,
+    "best_val_accuracy": 67.1309192200557,
+    "epochs_budget": 10,
+    "val_fraction": 0.1,
+    "batch_size": 16,
+    "device": "mps"
+  }
+}

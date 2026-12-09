@@ -1,0 +1,4 @@
+Dataset,Classes,Epochs,Accuracy (%),F1 macro (%),F1 pondéré (%),Durée (min)
+FER2013,7,10,67.19,62.12,66.99,131.5
+RAF-DB,7,10,82.59,74.11,82.65,56.2
+AffectNet,8,10,68.42,64.34,67.28,74.3

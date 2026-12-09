@@ -1,0 +1,96 @@
+{
+  "model": "LOGO-Former",
+  "dataset": "FER2013",
+  "run_number": 1,
+  "timestamp": "20261008_101626",
+  "seed": 2001,
+  "epochs": 10,
+  "minutes": 133.955994840463,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 66.50877681805517,
+  "f1_macro": 60.752451335854914,
+  "f1_weighted": 66.30278234680385,
+  "confusion_matrix": [
+    [
+      549,
+      6,
+      110,
+      43,
+      88,
+      130,
+      32
+    ],
+    [
+      34,
+      29,
+      21,
+      4,
+      3,
+      18,
+      2
+    ],
+    [
+      85,
+      11,
+      477,
+      21,
+      125,
+      205,
+      100
+    ],
+    [
+      26,
+      1,
+      33,
+      1530,
+      95,
+      43,
+      46
+    ],
+    [
+      66,
+      3,
+      62,
+      77,
+      804,
+      189,
+      32
+    ],
+    [
+      110,
+      5,
+      131,
+      46,
+      204,
+      729,
+      22
+    ],
+    [
+      27,
+      1,
+      81,
+      31,
+      17,
+      18,
+      656
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "selection": "validation",
+    "best_epoch": 10,
+    "best_val_accuracy": 66.36490250696379,
+    "val_fraction": 0.1,
+    "batch_size": 16,
+    "device": "mps"
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "n_resultats": 126,
+  "RQ1": [
+    {
+      "modele": "ResEmoteNet",
+      "jeu": "FER2013",
+      "publie": 79.79,
+      "reproduit": 60.309278350515456,
+      "sd": 0.4742837707035153,
+      "ecart": -19.48072164948455,
+      "ic95_ecart": [
+        -20.6589078503603,
+        -18.3025354486088
+      ],
+      "n": 3
+    },
+    {
+      "modele": "ResEmoteNet",
+      "jeu": "RAF-DB",
+      "publie": 94.76,
+      "reproduit": 78.94393741851367,
+      "sd": 0.22816166883963263,
+      "ecart": -15.816062581486335,
+      "ic95_ecart": [
+        -16.382847587426753,
+        -15.249277575545918
+      ],
+      "n": 3
+    },
+    {
+      "modele": "ResEmoteNet",
+      "jeu": "AffectNet",
+      "publie": 72.93,
+      "reproduit": 62.65555402488864,
+      "sd": 0.30744979548557005,
+      "ecart": -10.27444597511137,
+      "ic95_ecart": [
+        -11.038193606546997,
+        -9.510698343675742
+      ],
+      "n": 3
+    },
+    {
+      "modele": "EmoNeXt",
+      "jeu": "FER2013",
+      "publie": 73.34,
+      "reproduit": 72.45286504427592,
+      "sd": 0.48786515952527937,
+      "ecart": -0.8871349557240791,
+      "ic95_ecart": [
+        -2.09905919674992,
+        0.32478928530176177
+      ],
+      "n": 3
+    },
+    {
+      "modele": "ResMaskingNet",
+      "jeu": "FER2013",
+      "publie": 74.14,
+      "reproduit": 70.05665459273708,
+      "sd": 0.3453015964525124,
+      "ecart": -4.083345407262925,
+      "ic95_ecart": [
+        -4.941122124938204,
+        -3.2255686895876465
+      ],
+      "n": 3
+    },
+    {
+      "modele": "FER-former",
+      "jeu": "RAF-DB",
+      "publie": 91.3,
+      "reproduit": 78.53107344632768,
+      "sd": 0.9893570132839787,
+      "ecart": -12.768926553672316,
+      "ic95_ecart": [
+        -15.226625620755726,
+        -10.311227486588905
+      ],
+      "n": 3
+    }
+  ],
+  "RQ2": {
+    "rangs": {
+      "FER2013": {
+        "EmoNeXt": 1,
+        "ResMaskingNet": 2,
+        "ShuffViT-DFER": 3,
+        "MSSTNet": 4,
+        "LOGO-Former": 5,
+        "ResEmoteNet": 6,
+        "FER-former": 7
+      },
+      "RAF-DB": {
+        "EmoNeXt": 1,
+        "ResMaskingNet": 2,
+        "MSSTNet": 3,
+        "LOGO-Former": 4,
+        "ShuffViT-DFER": 5,
+        "ResEmoteNet": 6,
+        "FER-former": 7
+      },
+      "AffectNet": {
+        "EmoNeXt": 1,
+        "ResMaskingNet": 2,
+        "MSSTNet": 3,
+        "LOGO-Former": 4,
+        "ShuffViT-DFER": 5,
+        "ResEmoteNet": 6,
+        "FER-former": 7
+      }
+    },
+    "spearman": {
+      "FER2013~RAF-DB": {
+        "rho": 0.8928571428571429,
+        "p": 0.006807187408935391,
+        "n": 7
+      },
+      "FER2013~AffectNet": {
+        "rho": 0.8928571428571429,
+        "p": 0.006807187408935391,
+        "n": 7
+      },
+      "RAF-DB~AffectNet": {
+        "rho": 1.0,
+        "p": 0.0,
+        "n": 7
+      }
+    },
+    "friedman": {
+      "chi2": 51.66666666666663,
+      "p": 2.1759448550702186e-09,
+      "blocs": 9,
+      "k": 7,
+      "kendall_W": 0.9567901234567894
+    },
+    "comparaisons_appariees": [
+      {
+        "A": "EmoNeXt",
+        "B": "ResMaskingNet",
+        "ecart": 1.3360636877523844,
+        "victoires_A": 8,
+        "p_wilcoxon": 0.0078125,
+        "p_t": 0.0026437742019625324,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 0.01218843558343376
+      },
+      {
+        "A": "EmoNeXt",
+        "B": "MSSTNet",
+        "ecart": 3.591054877919632,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 4.036286904187043e-06,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 4.439915594605748e-05
+      },
+      {
+        "A": "EmoNeXt",
+        "B": "ShuffViT-DFER",
+        "ecart": 4.778343956495131,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 6.771722316628147e-08,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 1.2866272401593479e-06
+      },
+      {
+        "A": "EmoNeXt",
+        "B": "LOGO-Former",
+        "ecart": 4.57018914460463,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 1.0974474680709882e-06,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 1.5269646193610037e-05
+      },
+      {
+        "A": "EmoNeXt",
+        "B": "ResEmoteNet",
+        "ecart": 10.042922169761507,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 1.219805220739727e-07,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 2.073668875257536e-06
+      },
+      {
+        "A": "EmoNeXt",
+        "B": "FER-former",
+        "ecart": 11.793067819069904,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 1.0906890138292883e-06,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 1.5269646193610037e-05
+      },
+      {
+        "A": "ResMaskingNet",
+        "B": "MSSTNet",
+        "ecart": 2.2549911901672477,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 9.17405934995904e-08,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 1.6513306829926272e-06
+      },
+      {
+        "A": "ResMaskingNet",
+        "B": "ShuffViT-DFER",
+        "ecart": 3.442280268742746,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 1.0103941005999904e-05,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 0.00010103941005999904
+      },
+      {
+        "A": "ResMaskingNet",
+        "B": "LOGO-Former",
+        "ecart": 3.234125456852245,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 3.528131211344442e-07,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 5.645009938151107e-06
+      },
+      {
+        "A": "ResMaskingNet",
+        "B": "ResEmoteNet",
+        "ecart": 8.706858482009123,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 7.827184492958359e-09,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 1.6437087435212555e-07
+      },
+      {
+        "A": "ResMaskingNet",
+        "B": "FER-former",
+        "ecart": 10.457004131317518,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 2.5523899980183567e-06,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 3.062867997622028e-05
+      },
+      {
+        "A": "MSSTNet",
+        "B": "ShuffViT-DFER",
+        "ecart": 1.1872890785754986,
+        "victoires_A": 8,
+        "p_wilcoxon": 0.01953125,
+        "p_t": 0.017540179550891877,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 0.05262053865267563
+      },
+      {
+        "A": "MSSTNet",
+        "B": "LOGO-Former",
+        "ecart": 0.9791342666849974,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 0.0024376871166867523,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 0.01218843558343376
+      },
+      {
+        "A": "MSSTNet",
+        "B": "ResEmoteNet",
+        "ecart": 6.451867291841875,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 4.248098152815587e-08,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 8.496196305631174e-07
+      },
+      {
+        "A": "MSSTNet",
+        "B": "FER-former",
+        "ecart": 8.202012941150272,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 1.0199586865966495e-05,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 0.00010103941005999904
+      },
+      {
+        "A": "ShuffViT-DFER",
+        "B": "LOGO-Former",
+        "ecart": -0.2081548118905011,
+        "victoires_A": 4,
+        "p_wilcoxon": 0.5703125,
+        "p_t": 0.5446653391719408,
+        "p_wilcoxon_holm": 0.5703125,
+        "p_t_holm": 0.5446653391719408
+      },
+      {
+        "A": "ShuffViT-DFER",
+        "B": "ResEmoteNet",
+        "ecart": 5.264578213266377,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 4.436714690707773e-05,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 0.0003549371752566218
+      },
+      {
+        "A": "ShuffViT-DFER",
+        "B": "FER-former",
+        "ecart": 7.0147238625747725,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 0.00017940169329345553,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 0.0010764101597607332
+      },
+      {
+        "A": "LOGO-Former",
+        "B": "ResEmoteNet",
+        "ecart": 5.472733025156878,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 5.711283007421362e-07,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 8.566924511132042e-06
+      },
+      {
+        "A": "LOGO-Former",
+        "B": "FER-former",
+        "ecart": 7.222878674465274,
+        "victoires_A": 9,
+        "p_wilcoxon": 0.00390625,
+        "p_t": 4.500183122828718e-05,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 0.0003549371752566218
+      },
+      {
+        "A": "ResEmoteNet",
+        "B": "FER-former",
+        "ecart": 1.750145649308396,
+        "victoires_A": 8,
+        "p_wilcoxon": 0.02734375,
+        "p_t": 0.04879815972331452,
+        "p_wilcoxon_holm": 0.08203125,
+        "p_t_holm": 0.09759631944662904
+      }
+    ],
+    "spearman_f1": {
+      "FER2013~RAF-DB": {
+        "rho": 0.9642857142857145,
+        "p": 0.0004541491691941692
+      },
+      "FER2013~AffectNet": {
+        "rho": 0.9642857142857145,
+        "p": 0.0004541491691941692
+      },
+      "RAF-DB~AffectNet": {
+        "rho": 1.0,
+        "p": 0.0
+      }
+    },
+    "spearman_acc_f1": {
+      "FER2013": 0.9642857142857145,
+      "RAF-DB": 1.0,
+      "AffectNet": 1.0
+    }
+  },
+  "RQ3": {
+    "FER2013": {
+      "dyn": 67.34930807095755,
+      "stat": 66.06204138444727,
+      "p_mannwhitney": 0.7909848149786229,
+      "ecart_meilleurs": -4.685613256405574
+    },
+    "RAF-DB": {
+      "dyn": 83.71903520208603,
+      "stat": 82.72272926835794,
+      "p_mannwhitney": 0.5692908742444346,
+      "ecart_meilleurs": -3.107344733793184
+    },
+    "AffectNet": {
+      "dyn": 68.72732699637233,
+      "stat": 66.48252707054975,
+      "p_mannwhitney": 0.6221804511278195,
+      "ecart_meilleurs": -2.9802066435601375
+    }
+  },
+  "RQ4": {
+    "par_modele": {
+      "EmoNeXt": {
+        "ecart_moyen": 0.5065573675064378,
+        "p": 0.49609375,
+        "n": 9
+      },
+      "ResMaskingNet": {
+        "ecart_moyen": 0.3570514134231786,
+        "p": 0.3125,
+        "n": 9
+      },
+      "MSSTNet": {
+        "ecart_moyen": 1.2474282711617062,
+        "p": 0.0078125,
+        "n": 9
+      },
+      "ShuffViT-DFER": {
+        "ecart_moyen": 1.823864347755244,
+        "p": 0.00390625,
+        "n": 9
+      },
+      "LOGO-Former": {
+        "ecart_moyen": 1.7769789565495353,
+        "p": 0.00390625,
+        "n": 9
+      },
+      "ResEmoteNet": {
+        "ecart_moyen": 0.8962385641655486,
+        "p": 0.25,
+        "n": 9
+      },
+      "FER-former": {
+        "ecart_moyen": 3.274690045970447,
+        "p": 0.01953125,
+        "n": 9
+      }
+    },
+    "global": {
+      "ecart_moyen": 1.4118298523617283,
+      "p": 1.661937869701805e-08,
+      "n": 63,
+      "n_ameliorations": 49
+    },
+    "global_fer_raf": {
+      "ecart_moyen": 0.6496170155488599,
+      "p": 0.0007900707052832407,
+      "n": 42
+    }
+  },
+  "confusions": {
+    "FER2013": [
+      {
+        "vraie": "disgust",
+        "predite": "angry",
+        "taux": 0.25053625053625056
+      },
+      {
+        "vraie": "fear",
+        "predite": "sad",
+        "taux": 0.20670572916666669
+      },
+      {
+        "vraie": "sad",
+        "predite": "neutral",
+        "taux": 0.17405582922824303
+      },
+      {
+        "vraie": "neutral",
+        "predite": "sad",
+        "taux": 0.14733711814003783
+      },
+      {
+        "vraie": "angry",
+        "predite": "sad",
+        "taux": 0.14131623421811315
+      }
+    ],
+    "RAF-DB": [
+      {
+        "vraie": "disgust",
+        "predite": "neutral",
+        "taux": 0.1869047619047619
+      },
+      {
+        "vraie": "fear",
+        "predite": "surprise",
+        "taux": 0.1743886743886744
+      },
+      {
+        "vraie": "fear",
+        "predite": "sad",
+        "taux": 0.10617760617760619
+      },
+      {
+        "vraie": "sad",
+        "predite": "neutral",
+        "taux": 0.10579796772265393
+      },
+      {
+        "vraie": "disgust",
+        "predite": "sad",
+        "taux": 0.10535714285714284
+      }
+    ],
+    "AffectNet": [
+      {
+        "vraie": "fear",
+        "predite": "surprise",
+        "taux": 0.2682577838827839
+      },
+      {
+        "vraie": "surprise",
+        "predite": "neutral",
+        "taux": 0.2652281746031746
+      },
+      {
+        "vraie": "angry",
+        "predite": "sad",
+        "taux": 0.22398691723488
+      },
+      {
+        "vraie": "disgust",
+        "predite": "sad",
+        "taux": 0.19757326007326007
+      },
+      {
+        "vraie": "fear",
+        "predite": "sad",
+        "taux": 0.1844951923076923
+      }
+    ]
+  }
+}

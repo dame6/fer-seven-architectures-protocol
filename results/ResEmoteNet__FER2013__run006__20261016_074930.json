@@ -1,0 +1,95 @@
+{
+  "model": "ResEmoteNet",
+  "dataset": "FER2013",
+  "run_number": 6,
+  "timestamp": "20261016_074930",
+  "seed": 2003,
+  "epochs": 80,
+  "minutes": 371.49381612936656,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 60.755084981889105,
+  "f1_macro": 58.527490648772215,
+  "f1_weighted": 60.39387809216228,
+  "confusion_matrix": [
+    [
+      469,
+      21,
+      88,
+      87,
+      123,
+      155,
+      15
+    ],
+    [
+      21,
+      59,
+      8,
+      7,
+      3,
+      12,
+      1
+    ],
+    [
+      114,
+      5,
+      386,
+      68,
+      114,
+      257,
+      80
+    ],
+    [
+      38,
+      3,
+      31,
+      1456,
+      145,
+      53,
+      48
+    ],
+    [
+      80,
+      5,
+      67,
+      121,
+      718,
+      226,
+      16
+    ],
+    [
+      124,
+      6,
+      114,
+      129,
+      197,
+      663,
+      14
+    ],
+    [
+      25,
+      5,
+      84,
+      51,
+      25,
+      31,
+      610
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "trained_on": "combined",
+    "epochs_run": 46,
+    "combined_train_size": 49976,
+    "test_images_used": 7178,
+    "dropped_test_classes": []
+  }
+}

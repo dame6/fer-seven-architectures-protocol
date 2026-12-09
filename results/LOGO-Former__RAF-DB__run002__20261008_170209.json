@@ -1,0 +1,27 @@
+{
+  "model": "LOGO-Former",
+  "dataset": "RAF-DB",
+  "run_number": 2,
+  "timestamp": "20261008_170209",
+  "seed": 2001,
+  "epochs": 10,
+  "minutes": 272.73381003538765,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 84.8761408083442,
+  "f1_macro": 75.79365006728929,
+  "f1_weighted": 84.88351083248884,
+  "confusion_matrix": null,
+  "per_class": null,
+  "extra": {
+    "trained_on": "combined"
+  }
+}

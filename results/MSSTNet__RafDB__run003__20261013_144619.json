@@ -1,0 +1,97 @@
+{
+  "model": "MSSTNet",
+  "dataset": "RafDB",
+  "run_number": 3,
+  "timestamp": "20261013_144619",
+  "seed": 2002,
+  "epochs": 7,
+  "minutes": 111.82667601505915,
+  "num_classes": 7,
+  "class_names": [
+    "surprise",
+    "fear",
+    "disgust",
+    "happy",
+    "sad",
+    "angry",
+    "neutral"
+  ],
+  "accuracy": 83.9960886571056,
+  "f1_macro": 75.84511929465954,
+  "f1_weighted": 83.92911189423687,
+  "confusion_matrix": [
+    [
+      286,
+      5,
+      4,
+      5,
+      8,
+      2,
+      19
+    ],
+    [
+      16,
+      37,
+      3,
+      4,
+      7,
+      6,
+      1
+    ],
+    [
+      5,
+      1,
+      82,
+      9,
+      22,
+      10,
+      31
+    ],
+    [
+      8,
+      1,
+      8,
+      1082,
+      16,
+      9,
+      61
+    ],
+    [
+      3,
+      4,
+      14,
+      6,
+      407,
+      3,
+      41
+    ],
+    [
+      6,
+      1,
+      13,
+      4,
+      8,
+      124,
+      6
+    ],
+    [
+      24,
+      0,
+      14,
+      18,
+      57,
+      8,
+      559
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "selection": "validation",
+    "best_epoch": 7,
+    "best_val_accuracy": 83.278955954323,
+    "epochs_budget": 10,
+    "val_fraction": 0.1,
+    "batch_size": 16,
+    "device": "mps"
+  }
+}

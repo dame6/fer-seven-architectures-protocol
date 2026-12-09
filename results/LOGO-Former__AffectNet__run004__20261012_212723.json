@@ -1,0 +1,27 @@
+{
+  "model": "LOGO-Former",
+  "dataset": "AffectNet",
+  "run_number": 4,
+  "timestamp": "20261012_212723",
+  "seed": 2002,
+  "epochs": 10,
+  "minutes": 282.0270699183146,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 71.65682265636832,
+  "f1_macro": 67.80616725791407,
+  "f1_weighted": 70.60079634914823,
+  "confusion_matrix": null,
+  "per_class": null,
+  "extra": {
+    "trained_on": "combined"
+  }
+}

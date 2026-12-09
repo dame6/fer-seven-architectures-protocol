@@ -1,0 +1,93 @@
+{
+  "model": "ResidualMaskingNetwork",
+  "dataset": "rafdb",
+  "run_number": 1,
+  "timestamp": "20261022_183639",
+  "seed": 2001,
+  "epochs": 21,
+  "minutes": null,
+  "num_classes": 7,
+  "class_names": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "accuracy": 86.04954367666232,
+  "f1_macro": 79.09988313144744,
+  "f1_weighted": 85.9863490989199,
+  "confusion_matrix": [
+    [
+      291,
+      10,
+      6,
+      2,
+      4,
+      2,
+      14
+    ],
+    [
+      15,
+      45,
+      2,
+      2,
+      6,
+      1,
+      3
+    ],
+    [
+      5,
+      1,
+      96,
+      12,
+      14,
+      10,
+      22
+    ],
+    [
+      7,
+      1,
+      8,
+      1111,
+      9,
+      4,
+      45
+    ],
+    [
+      4,
+      4,
+      9,
+      12,
+      400,
+      3,
+      46
+    ],
+    [
+      8,
+      6,
+      7,
+      8,
+      0,
+      124,
+      9
+    ],
+    [
+      25,
+      0,
+      15,
+      25,
+      41,
+      1,
+      573
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "batch_size": 16,
+    "imagenet_backbone": true,
+    "device": "mps"
+  }
+}

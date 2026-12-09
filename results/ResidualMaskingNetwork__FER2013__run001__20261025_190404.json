@@ -1,0 +1,93 @@
+{
+  "model": "ResidualMaskingNetwork",
+  "dataset": "FER2013",
+  "run_number": 1,
+  "timestamp": "20261025_190404",
+  "seed": 2001,
+  "epochs": 25,
+  "minutes": null,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 70.61855670103093,
+  "f1_macro": 68.58178565627033,
+  "f1_weighted": 70.57327178591528,
+  "confusion_matrix": [
+    [
+      622,
+      18,
+      89,
+      20,
+      78,
+      112,
+      19
+    ],
+    [
+      28,
+      67,
+      4,
+      2,
+      2,
+      5,
+      3
+    ],
+    [
+      116,
+      0,
+      543,
+      16,
+      100,
+      175,
+      74
+    ],
+    [
+      32,
+      2,
+      19,
+      1558,
+      88,
+      35,
+      40
+    ],
+    [
+      53,
+      3,
+      50,
+      64,
+      864,
+      180,
+      19
+    ],
+    [
+      116,
+      4,
+      138,
+      40,
+      200,
+      734,
+      15
+    ],
+    [
+      16,
+      3,
+      70,
+      38,
+      14,
+      9,
+      681
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "trained_on": "combined",
+    "batch_size": 16,
+    "imagenet_backbone": true
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "model": "LOGO-Former",
+  "dataset": "RAF-DB",
+  "run_number": 1,
+  "timestamp": "20261008_111239",
+  "seed": 2001,
+  "epochs": 10,
+  "minutes": 55.83044559955597,
+  "num_classes": 7,
+  "class_names": [
+    "Surprise",
+    "Fear",
+    "Disgust",
+    "Happiness",
+    "Sadness",
+    "Anger",
+    "Neutral"
+  ],
+  "accuracy": 83.11603650586702,
+  "f1_macro": 73.32764424134606,
+  "f1_weighted": 83.02971061725624,
+  "confusion_matrix": [
+    [
+      257,
+      21,
+      6,
+      9,
+      6,
+      2,
+      28
+    ],
+    [
+      10,
+      47,
+      1,
+      3,
+      7,
+      2,
+      4
+    ],
+    [
+      6,
+      5,
+      70,
+      20,
+      15,
+      8,
+      36
+    ],
+    [
+      6,
+      2,
+      12,
+      1115,
+      7,
+      6,
+      37
+    ],
+    [
+      2,
+      9,
+      16,
+      14,
+      391,
+      2,
+      44
+    ],
+    [
+      7,
+      8,
+      12,
+      9,
+      7,
+      109,
+      10
+    ],
+    [
+      14,
+      4,
+      23,
+      36,
+      39,
+      3,
+      561
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "selection": "validation",
+    "best_epoch": 9,
+    "best_val_accuracy": 80.75040783034257,
+    "val_fraction": 0.1,
+    "batch_size": 16,
+    "device": "mps"
+  }
+}

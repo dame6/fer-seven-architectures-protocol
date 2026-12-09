@@ -1,0 +1,94 @@
+{
+  "model": "Shuffle",
+  "dataset": "AffectNet",
+  "run_number": 4,
+  "timestamp": "20261010_053747",
+  "seed": 2002,
+  "epochs": 20,
+  "minutes": 133.00902653137842,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 70.8314402544298,
+  "f1_macro": 66.72443791451158,
+  "f1_weighted": 69.72677700278498,
+  "confusion_matrix": [
+    [
+      852,
+      243,
+      70,
+      0,
+      3,
+      395,
+      155
+    ],
+    [
+      163,
+      642,
+      41,
+      14,
+      35,
+      241,
+      112
+    ],
+    [
+      74,
+      76,
+      691,
+      0,
+      0,
+      316,
+      507
+    ],
+    [
+      0,
+      0,
+      1,
+      2527,
+      174,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      141,
+      2219,
+      3,
+      5
+    ],
+    [
+      49,
+      39,
+      33,
+      0,
+      0,
+      1396,
+      67
+    ],
+    [
+      27,
+      36,
+      131,
+      56,
+      510,
+      133,
+      1027
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "trained_on": "combined",
+    "combined_train_images": 55529,
+    "test_images_evaluated": 13206,
+    "test_images_skipped": 1312
+  }
+}

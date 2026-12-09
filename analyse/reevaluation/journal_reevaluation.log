@@ -1,0 +1,677 @@
+[03/12 23:06:45] tache 1/18 : EmoNeXt spec graine 2001 FER2013,RafDB,AffectNet
+  EmoNeXt__spec__seed2001__FER2013.tsv: 7178 images a traiter (sur 7178), poids EmoNeXt_tiny_FER2013_2026-10-20_19-52-47.pt
+    32/7178  pred_single 59.38%
+    2080/7178  pred_single 60.91%
+    4160/7178  pred_single 74.54%
+    6272/7178  pred_single 71.13%
+  EmoNeXt__spec__seed2001__FER2013.tsv: fini en 214 s, 34.2 images/s en regime etabli ; pred_single 72.65%
+  EmoNeXt__spec__seed2001__RafDB.tsv: 3068 images a traiter (sur 3068), poids EmoNeXt_tiny_RafDB_2026-10-21_03-37-57.pt
+    32/3068  pred_single 68.75%
+    2112/3068  pred_single 88.07%
+  EmoNeXt__spec__seed2001__RafDB.tsv: fini en 94 s, 34.4 images/s en regime etabli ; pred_single 87.65%
+  EmoNeXt__spec__seed2001__AffectNet.tsv: 14518 images a traiter (sur 14518), poids EmoNeXt_tiny_AffectNet_2026-10-21_06-58-01.pt
+    32/14518  pred_single 43.75%
+    2112/14518  pred_single 53.84%
+    4192/14518  pred_single 57.37%
+    6272/14518  pred_single 57.02%
+    8288/14518  pred_single 65.84%
+    10304/14518  pred_single 71.55%
+    12320/14518  pred_single 75.38%
+    14336/14518  pred_single 72.24%
+  EmoNeXt__spec__seed2001__AffectNet.tsv: fini en 435 s, 33.7 images/s en regime etabli ; pred_single 72.21%
+[03/12 23:19:13] tache 2/18 : EmoNeXt spec graine 2002 FER2013,RafDB,AffectNet
+  EmoNeXt__spec__seed2002__FER2013.tsv: 7178 images a traiter (sur 7178), poids EmoNeXt_tiny_FER2013_2026-10-25_19-09-40.pt
+    32/7178  pred_single 62.50%
+    2112/7178  pred_single 60.32%
+    4160/7178  pred_single 73.99%
+    6208/7178  pred_single 70.49%
+  EmoNeXt__spec__seed2002__FER2013.tsv: fini en 215 s, 34.0 images/s en regime etabli ; pred_single 72.11%
+  EmoNeXt__spec__seed2002__RafDB.tsv: 3068 images a traiter (sur 3068), poids EmoNeXt_tiny_RafDB_2026-10-26_02-54-49.pt
+    32/3068  pred_single 75.00%
+    2112/3068  pred_single 88.16%
+  EmoNeXt__spec__seed2002__RafDB.tsv: fini en 94 s, 34.0 images/s en regime etabli ; pred_single 87.13%
+  EmoNeXt__spec__seed2002__AffectNet.tsv: 14518 images a traiter (sur 14518), poids EmoNeXt_tiny_AffectNet_2026-10-26_06-13-52.pt
+    32/14518  pred_single 37.50%
+    2112/14518  pred_single 53.46%
+    4160/14518  pred_single 56.42%
+    6176/14518  pred_single 56.22%
+    8224/14518  pred_single 65.37%
+    10272/14518  pred_single 71.33%
+    12320/14518  pred_single 74.99%
+    14368/14518  pred_single 71.92%
+  EmoNeXt__spec__seed2002__AffectNet.tsv: fini en 433 s, 33.8 images/s en regime etabli ; pred_single 71.87%
+[03/12 23:31:40] tache 3/18 : EmoNeXt spec graine 2003 FER2013,RafDB,AffectNet
+  EmoNeXt__spec__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids EmoNeXt_tiny_FER2013_2026-11-01_05-58-41.pt
+    32/7178  pred_single 56.25%
+    2112/7178  pred_single 60.65%
+    4160/7178  pred_single 73.77%
+    6208/7178  pred_single 70.30%
+  EmoNeXt__spec__seed2003__FER2013.tsv: fini en 215 s, 34.1 images/s en regime etabli ; pred_single 71.79%
+  EmoNeXt__spec__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids EmoNeXt_tiny_RafDB_2026-11-01_13-43-49.pt
+    32/3068  pred_single 71.88%
+    2112/3068  pred_single 88.54%
+  EmoNeXt__spec__seed2003__RafDB.tsv: fini en 94 s, 34.1 images/s en regime etabli ; pred_single 87.55%
+  EmoNeXt__spec__seed2003__AffectNet.tsv: 14518 images a traiter (sur 14518), poids EmoNeXt_tiny_AffectNet_2026-11-02_22-07-51.pt
+    32/14518  pred_single 46.88%
+    2112/14518  pred_single 53.27%
+    4160/14518  pred_single 56.90%
+    6208/14518  pred_single 56.96%
+    8256/14518  pred_single 66.04%
+    10304/14518  pred_single 71.87%
+    12352/14518  pred_single 74.13%
+    14400/14518  pred_single 71.08%
+  EmoNeXt__spec__seed2003__AffectNet.tsv: fini en 432 s, 33.9 images/s en regime etabli ; pred_single 71.10%
+[03/12 23:44:05] tache 4/18 : EmoNeXt spec graine 2001 FER2013 (dix recadrages)
+  EmoNeXt__spec__seed2001__FER2013__ten.tsv: 7178 images a traiter (sur 7178), poids EmoNeXt_tiny_FER2013_2026-10-20_19-52-47.pt
+    4/7178  pred_single 50.00%  pred_ten 75.00%
+    208/7178  pred_single 67.79%  pred_ten 67.31%
+    408/7178  pred_single 67.16%  pred_ten 66.42%
+    608/7178  pred_single 67.43%  pred_ten 67.60%
+    808/7178  pred_single 67.45%  pred_ten 67.82%
+    1008/7178  pred_single 67.16%  pred_ten 67.56%
+    1208/7178  pred_single 65.73%  pred_ten 66.47%
+    1408/7178  pred_single 64.35%  pred_ten 64.91%
+    1608/7178  pred_single 63.00%  pred_ten 63.87%
+    1808/7178  pred_single 62.00%  pred_ten 62.89%
+    2008/7178  pred_single 61.11%  pred_ten 61.95%
+    2208/7178  pred_single 62.32%  pred_ten 63.09%
+    2408/7178  pred_single 64.70%  pred_ten 65.37%
+    2608/7178  pred_single 66.83%  pred_ten 67.48%
+    2808/7178  pred_single 68.66%  pred_ten 69.23%
+    3008/7178  pred_single 70.25%  pred_ten 70.78%
+    3208/7178  pred_single 71.54%  pred_ten 72.04%
+    3408/7178  pred_single 72.65%  pred_ten 73.18%
+    3608/7178  pred_single 73.50%  pred_ten 73.89%
+    3808/7178  pred_single 74.29%  pred_ten 74.66%
+    4008/7178  pred_single 74.58%  pred_ten 74.90%
+    4208/7178  pred_single 74.50%  pred_ten 74.86%
+    4408/7178  pred_single 74.34%  pred_ten 74.66%
+    4608/7178  pred_single 73.81%  pred_ten 74.05%
+    4808/7178  pred_single 73.67%  pred_ten 73.92%
+    5008/7178  pred_single 73.62%  pred_ten 73.86%
+    5204/7178  pred_single 73.17%  pred_ten 73.35%
+    5404/7178  pred_single 72.78%  pred_ten 72.87%
+    5600/7178  pred_single 72.36%  pred_ten 72.50%
+    5800/7178  pred_single 71.95%  pred_ten 72.14%
+    5996/7178  pred_single 71.60%  pred_ten 71.78%
+    6192/7178  pred_single 71.35%  pred_ten 71.58%
+    6392/7178  pred_single 71.20%  pred_ten 71.45%
+    6592/7178  pred_single 71.59%  pred_ten 71.83%
+    6788/7178  pred_single 71.88%  pred_ten 72.16%
+    6988/7178  pred_single 72.25%  pred_ten 72.54%
+  EmoNeXt__spec__seed2001__FER2013__ten.tsv: fini en 2183 s, 3.3 images/s en regime etabli ; pred_single 72.65%  pred_ten 72.99%
+[04/12 00:20:31] tache 5/18 : EmoNeXt spec graine 2002 FER2013 (dix recadrages)
+  EmoNeXt__spec__seed2002__FER2013__ten.tsv: 7178 images a traiter (sur 7178), poids EmoNeXt_tiny_FER2013_2026-10-25_19-09-40.pt
+    4/7178  pred_single 75.00%  pred_ten 75.00%
+    208/7178  pred_single 64.90%  pred_ten 65.38%
+    408/7178  pred_single 65.93%  pred_ten 65.93%
+    608/7178  pred_single 67.11%  pred_ten 66.61%
+    808/7178  pred_single 66.96%  pred_ten 66.96%
+    1008/7178  pred_single 66.37%  pred_ten 66.27%
+    1208/7178  pred_single 65.07%  pred_ten 65.31%
+    1408/7178  pred_single 63.57%  pred_ten 63.99%
+    1608/7178  pred_single 62.00%  pred_ten 62.31%
+    1808/7178  pred_single 61.06%  pred_ten 61.17%
+    2008/7178  pred_single 60.21%  pred_ten 60.36%
+    2204/7178  pred_single 61.57%  pred_ten 61.66%
+    2400/7178  pred_single 64.00%  pred_ten 64.12%
+    2600/7178  pred_single 66.12%  pred_ten 66.23%
+    2800/7178  pred_single 67.82%  pred_ten 67.89%
+    3000/7178  pred_single 69.40%  pred_ten 69.53%
+    3200/7178  pred_single 70.91%  pred_ten 71.03%
+    3400/7178  pred_single 72.03%  pred_ten 72.18%
+    3600/7178  pred_single 72.86%  pred_ten 73.00%
+    3800/7178  pred_single 73.63%  pred_ten 73.76%
+    4000/7178  pred_single 73.92%  pred_ten 74.05%
+    4200/7178  pred_single 73.88%  pred_ten 73.88%
+    4400/7178  pred_single 73.66%  pred_ten 73.61%
+    4600/7178  pred_single 73.22%  pred_ten 73.17%
+    4800/7178  pred_single 73.15%  pred_ten 73.21%
+    5000/7178  pred_single 72.68%  pred_ten 72.84%
+    5200/7178  pred_single 72.44%  pred_ten 72.63%
+    5400/7178  pred_single 72.04%  pred_ten 72.20%
+    5600/7178  pred_single 71.62%  pred_ten 71.80%
+    5800/7178  pred_single 71.09%  pred_ten 71.28%
+    6000/7178  pred_single 70.75%  pred_ten 70.93%
+    6200/7178  pred_single 70.55%  pred_ten 70.68%
+    6400/7178  pred_single 70.42%  pred_ten 70.64%
+    6600/7178  pred_single 70.86%  pred_ten 71.03%
+    6800/7178  pred_single 71.28%  pred_ten 71.35%
+    7000/7178  pred_single 71.70%  pred_ten 71.77%
+  EmoNeXt__spec__seed2002__FER2013__ten.tsv: fini en 2177 s, 3.3 images/s en regime etabli ; pred_single 72.11%  pred_ten 72.16%
+[04/12 00:56:51] tache 6/18 : EmoNeXt spec graine 2003 FER2013 (dix recadrages)
+  EmoNeXt__spec__seed2003__FER2013__ten.tsv: 7178 images a traiter (sur 7178), poids EmoNeXt_tiny_FER2013_2026-11-01_05-58-41.pt
+    4/7178  pred_single 75.00%  pred_ten 75.00%
+    208/7178  pred_single 65.87%  pred_ten 62.50%
+    408/7178  pred_single 65.44%  pred_ten 62.99%
+    608/7178  pred_single 66.78%  pred_ten 64.64%
+    804/7178  pred_single 67.04%  pred_ten 66.04%
+    1000/7178  pred_single 66.00%  pred_ten 65.30%
+    1196/7178  pred_single 64.72%  pred_ten 64.13%
+    1392/7178  pred_single 63.51%  pred_ten 63.36%
+    1588/7178  pred_single 62.34%  pred_ten 62.03%
+    1784/7178  pred_single 61.49%  pred_ten 61.32%
+    1980/7178  pred_single 60.30%  pred_ten 60.15%
+    2176/7178  pred_single 61.53%  pred_ten 61.31%
+    2372/7178  pred_single 63.70%  pred_ten 63.62%
+    2568/7178  pred_single 65.73%  pred_ten 65.69%
+    2768/7178  pred_single 67.70%  pred_ten 67.63%
+    2968/7178  pred_single 69.31%  pred_ten 69.31%
+    3168/7178  pred_single 70.77%  pred_ten 70.68%
+    3368/7178  pred_single 71.76%  pred_ten 71.70%
+    3568/7178  pred_single 72.62%  pred_ten 72.59%
+    3768/7178  pred_single 73.43%  pred_ten 73.41%
+    3968/7178  pred_single 73.82%  pred_ten 73.97%
+    4168/7178  pred_single 73.78%  pred_ten 73.92%
+    4368/7178  pred_single 73.42%  pred_ten 73.51%
+    4568/7178  pred_single 73.18%  pred_ten 73.25%
+    4768/7178  pred_single 72.94%  pred_ten 73.05%
+    4968/7178  pred_single 72.64%  pred_ten 72.75%
+    5168/7178  pred_single 72.39%  pred_ten 72.62%
+    5368/7178  pred_single 71.91%  pred_ten 72.19%
+    5568/7178  pred_single 71.62%  pred_ten 71.91%
+    5768/7178  pred_single 71.17%  pred_ten 71.46%
+    5964/7178  pred_single 70.81%  pred_ten 71.21%
+    6160/7178  pred_single 70.44%  pred_ten 70.86%
+    6356/7178  pred_single 70.15%  pred_ten 70.59%
+    6552/7178  pred_single 70.57%  pred_ten 71.02%
+    6748/7178  pred_single 70.98%  pred_ten 71.38%
+    6944/7178  pred_single 71.36%  pred_ten 71.76%
+    7144/7178  pred_single 71.72%  pred_ten 72.07%
+  EmoNeXt__spec__seed2003__FER2013__ten.tsv: fini en 2195 s, 3.3 images/s en regime etabli ; pred_single 71.79%  pred_ten 72.12%
+[04/12 01:33:29] tache 7/18 : Shuffle spec graine 2003 FER2013,RafDB,AffectNet
+  Shuffle__spec__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids shuffvit_fer2013.pt
+    32/7178  pred_single 65.62%
+  Shuffle__spec__seed2003__FER2013.tsv: fini en 49 s, 159.1 images/s en regime etabli ; pred_single 67.99%
+  Shuffle__spec__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids shuffvit_rafdb.pt
+    32/3068  pred_single 68.75%
+  Shuffle__spec__seed2003__RafDB.tsv: fini en 24 s, 156.9 images/s en regime etabli ; pred_single 82.04%
+  Shuffle__spec__seed2003__AffectNet.tsv: 14518 images a traiter (sur 14518), poids shuffvit_affectnet.pt
+    32/14518  pred_single 46.88%
+    9568/14518  pred_single 64.03%
+  Shuffle__spec__seed2003__AffectNet.tsv: fini en 96 s, 158.1 images/s en regime etabli ; pred_single 67.27%
+[04/12 01:36:21] tache 8/18 : ResEmoteNet spec graine 2003 FER2013,RafDB,AffectNet
+  ResEmoteNet__spec__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids best_model_FER2013.pth
+    32/7178  pred_single 43.75%
+  ResEmoteNet__spec__seed2003__FER2013.tsv: fini en 29 s, 290.1 images/s en regime etabli ; pred_single 60.80%
+  ResEmoteNet__spec__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids best_model_RafDB.pth
+    32/3068  pred_single 62.50%
+  ResEmoteNet__spec__seed2003__RafDB.tsv: fini en 15 s, 282.6 images/s en regime etabli ; pred_single 78.72%
+  ResEmoteNet__spec__seed2003__AffectNet.tsv: 14518 images a traiter (sur 14518), poids best_model_AffectNet.pth
+    32/14518  pred_single 25.00%
+  ResEmoteNet__spec__seed2003__AffectNet.tsv: fini en 55 s, 282.7 images/s en regime etabli ; pred_single 62.72%
+[04/12 01:38:04] tache 9/18 : MSSTNet spec graine 2003 FER2013,RafDB,AffectNet
+  MSSTNet__spec__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids msstnet_best_FER2013.pt
+    32/7178  pred_single 56.25%
+    1312/7178  pred_single 59.83%
+    2560/7178  pred_single 62.19%
+    3808/7178  pred_single 70.12%
+    5056/7178  pred_single 68.99%
+    6304/7178  pred_single 66.55%
+  MSSTNet__spec__seed2003__FER2013.tsv: fini en 353 s, 20.6 images/s en regime etabli ; pred_single 68.04%
+  MSSTNet__spec__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids msstnet_best_RafDB.pt
+    32/3068  pred_single 68.75%
+    1280/3068  pred_single 86.64%
+    2528/3068  pred_single 86.31%
+  MSSTNet__spec__seed2003__RafDB.tsv: fini en 153 s, 20.6 images/s en regime etabli ; pred_single 85.17%
+  MSSTNet__spec__seed2003__AffectNet.tsv: 14518 images a traiter (sur 14518), poids msstnet_best_AffectNet.pt
+    32/14518  pred_single 46.88%
+    1280/14518  pred_single 51.17%
+    2528/14518  pred_single 53.32%
+    3776/14518  pred_single 53.05%
+    5024/14518  pred_single 51.73%
+    6272/14518  pred_single 53.00%
+    7520/14518  pred_single 59.44%
+    8768/14518  pred_single 64.29%
+    10016/14518  pred_single 68.08%
+    11264/14518  pred_single 70.90%
+    12512/14518  pred_single 72.60%
+    13760/14518  pred_single 69.11%
+  MSSTNet__spec__seed2003__AffectNet.tsv: fini en 712 s, 20.5 images/s en regime etabli ; pred_single 68.80%
+[04/12 01:58:27] tache 10/18 : LOGO-Former spec graine 2003 FER2013,RafDB,AffectNet
+  LOGO-Former__spec__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids logoformer_fer2013.pt
+    32/7178  pred_single 53.12%
+    2016/7178  pred_single 54.91%
+    4000/7178  pred_single 70.35%
+    5984/7178  pred_single 66.76%
+  LOGO-Former__spec__seed2003__FER2013.tsv: fini en 224 s, 32.6 images/s en regime etabli ; pred_single 67.19%
+  LOGO-Former__spec__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids logoformer_raf-db.pt
+    32/3068  pred_single 75.00%
+    2016/3068  pred_single 85.96%
+  LOGO-Former__spec__seed2003__RafDB.tsv: fini en 98 s, 32.6 images/s en regime etabli ; pred_single 82.59%
+  LOGO-Former__spec__seed2003__AffectNet.tsv: 14518 images a traiter (sur 14518), poids logoformer_affectnet.pt
+    32/14518  pred_single 40.62%
+    2016/14518  pred_single 49.16%
+    3968/14518  pred_single 52.17%
+    5920/14518  pred_single 50.27%
+    7872/14518  pred_single 60.82%
+    9824/14518  pred_single 67.53%
+    11776/14518  pred_single 71.39%
+    13728/14518  pred_single 68.74%
+  LOGO-Former__spec__seed2003__AffectNet.tsv: fini en 452 s, 32.4 images/s en regime etabli ; pred_single 68.42%
+[04/12 02:11:25] tache 11/18 : ResidualMaskingNetwork spec graine 2003 FER2013,RafDB,AffectNet
+  ResidualMaskingNetwork__spec__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids resmasking_dropout1_fer2013_best.pt
+    32/7178  pred_single 53.12%
+    736/7178  pred_single 59.10%
+    1440/7178  pred_single 59.38%
+    2144/7178  pred_single 59.10%
+    2848/7178  pred_single 66.68%
+    3552/7178  pred_single 71.00%
+    4256/7178  pred_single 72.09%
+    4960/7178  pred_single 70.91%
+    5664/7178  pred_single 69.33%
+    6336/7178  pred_single 68.43%
+    7040/7178  pred_single 69.90%
+  ResidualMaskingNetwork__spec__seed2003__FER2013.tsv: fini en 642 s, 11.2 images/s en regime etabli ; pred_single 70.12%
+  ResidualMaskingNetwork__spec__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids resmasking_dropout1_rafdb_best.pt
+    32/3068  pred_single 68.75%
+    736/3068  pred_single 78.94%
+    1440/3068  pred_single 87.01%
+    2144/3068  pred_single 87.78%
+    2848/3068  pred_single 87.29%
+  ResidualMaskingNetwork__spec__seed2003__RafDB.tsv: fini en 273 s, 11.4 images/s en regime etabli ; pred_single 86.96%
+  ResidualMaskingNetwork__spec__seed2003__AffectNet.tsv: 14518 images a traiter (sur 14518), poids resmasking_dropout1_affectnet_best.pt
+    32/14518  pred_single 43.75%
+    736/14518  pred_single 50.27%
+    1440/14518  pred_single 52.22%
+    2144/14518  pred_single 53.40%
+    2848/14518  pred_single 57.41%
+    3552/14518  pred_single 56.42%
+    4256/14518  pred_single 55.57%
+    4960/14518  pred_single 54.44%
+    5664/14518  pred_single 53.87%
+    6336/14518  pred_single 56.11%
+    7040/14518  pred_single 59.84%
+    7744/14518  pred_single 62.89%
+    8448/14518  pred_single 65.51%
+    9152/14518  pred_single 67.73%
+    9856/14518  pred_single 69.63%
+    10560/14518  pred_single 71.28%
+    11264/14518  pred_single 72.72%
+    11968/14518  pred_single 73.85%
+    12672/14518  pred_single 74.37%
+    13376/14518  pred_single 71.53%
+    14080/14518  pred_single 71.35%
+  ResidualMaskingNetwork__spec__seed2003__AffectNet.tsv: fini en 1270 s, 11.5 images/s en regime etabli ; pred_single 71.36%
+[04/12 02:47:58] tache 12/18 : Shuffle comb graine 2003 FER2013,RafDB,AffectNet
+  Shuffle__comb__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids shuffvit_combined.pt
+    32/7178  pred_single 62.50%
+  Shuffle__comb__seed2003__FER2013.tsv: fini en 47 s, 166.1 images/s en regime etabli ; pred_single 69.35%
+  Shuffle__comb__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids shuffvit_combined.pt
+    32/3068  pred_single 75.00%
+  Shuffle__comb__seed2003__RafDB.tsv: fini en 23 s, 164.1 images/s en regime etabli ; pred_single 83.41%
+  Shuffle__comb__seed2003__AffectNet.tsv: 13206 images a traiter (sur 13206), poids shuffvit_combined.pt
+    32/13206  pred_single 46.88%
+    10048/13206  pred_single 71.67%
+  Shuffle__comb__seed2003__AffectNet.tsv: fini en 84 s, 164.9 images/s en regime etabli ; pred_single 70.13%
+[04/12 02:50:34] tache 13/18 : ResEmoteNet comb graine 2003 FER2013,RafDB,AffectNet
+  ResEmoteNet__comb__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids best_model_combined.pt
+    32/7178  pred_single 43.75%
+  ResEmoteNet__comb__seed2003__FER2013.tsv: fini en 28 s, 297.9 images/s en regime etabli ; pred_single 60.76%
+  ResEmoteNet__comb__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids best_model_combined.pt
+    32/3068  pred_single 68.75%
+  ResEmoteNet__comb__seed2003__RafDB.tsv: fini en 15 s, 287.9 images/s en regime etabli ; pred_single 77.80%
+  ResEmoteNet__comb__seed2003__AffectNet.tsv: 13206 images a traiter (sur 13206), poids best_model_combined.pt
+    32/13206  pred_single 25.00%
+  ResEmoteNet__comb__seed2003__AffectNet.tsv: fini en 51 s, 282.6 images/s en regime etabli ; pred_single 66.64%
+[04/12 02:52:10] tache 14/18 : LOGO-Former comb graine 2003 FER2013,RafDB,AffectNet
+  LOGO-Former__comb__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids logoformer_combined.pt
+    32/7178  pred_single 62.50%
+    2016/7178  pred_single 53.72%
+    4000/7178  pred_single 68.95%
+    5984/7178  pred_single 66.24%
+  LOGO-Former__comb__seed2003__FER2013.tsv: fini en 224 s, 32.6 images/s en regime etabli ; pred_single 67.26%
+  LOGO-Former__comb__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids logoformer_combined.pt
+    32/3068  pred_single 65.62%
+    2016/3068  pred_single 87.45%
+  LOGO-Former__comb__seed2003__RafDB.tsv: fini en 98 s, 32.5 images/s en regime etabli ; pred_single 85.40%
+  LOGO-Former__comb__seed2003__AffectNet.tsv: 13206 images a traiter (sur 13206), poids logoformer_combined.pt
+    32/13206  pred_single 50.00%
+    2016/13206  pred_single 54.96%
+    3968/13206  pred_single 51.84%
+    5920/13206  pred_single 59.83%
+    7872/13206  pred_single 68.23%
+    9824/13206  pred_single 73.42%
+    11776/13206  pred_single 72.08%
+  LOGO-Former__comb__seed2003__AffectNet.tsv: fini en 411 s, 32.4 images/s en regime etabli ; pred_single 71.92%
+[04/12 03:04:27] tache 15/18 : ResidualMaskingNetwork comb graine 2003 FER2013,RafDB,AffectNet
+  ResidualMaskingNetwork__comb__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids resmasking_dropout1_combined_best.pt
+    32/7178  pred_single 56.25%
+    736/7178  pred_single 65.22%
+    1440/7178  pred_single 62.64%
+    2144/7178  pred_single 61.15%
+    2848/7178  pred_single 68.15%
+    3552/7178  pred_single 72.27%
+    4256/7178  pred_single 72.91%
+    4960/7178  pred_single 71.27%
+    5664/7178  pred_single 69.84%
+    6368/7178  pred_single 68.55%
+    7072/7178  pred_single 69.81%
+  ResidualMaskingNetwork__comb__seed2003__FER2013.tsv: fini en 634 s, 11.4 images/s en regime etabli ; pred_single 70.02%
+  ResidualMaskingNetwork__comb__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids resmasking_dropout1_combined_best.pt
+    32/3068  pred_single 75.00%
+    736/3068  pred_single 78.94%
+    1440/3068  pred_single 86.46%
+    2144/3068  pred_single 86.75%
+    2848/3068  pred_single 86.41%
+  ResidualMaskingNetwork__comb__seed2003__RafDB.tsv: fini en 270 s, 11.5 images/s en regime etabli ; pred_single 85.79%
+  ResidualMaskingNetwork__comb__seed2003__AffectNet.tsv: 13206 images a traiter (sur 13206), poids resmasking_dropout1_combined_best.pt
+    32/13206  pred_single 46.88%
+    736/13206  pred_single 56.11%
+    1440/13206  pred_single 57.57%
+    2144/13206  pred_single 56.11%
+    2848/13206  pred_single 56.53%
+    3552/13206  pred_single 55.49%
+    4256/13206  pred_single 55.12%
+    4960/13206  pred_single 57.32%
+    5664/13206  pred_single 61.79%
+    6368/13206  pred_single 65.22%
+    7072/13206  pred_single 68.14%
+    7776/13206  pred_single 70.45%
+    8480/13206  pred_single 72.49%
+    9184/13206  pred_single 74.13%
+    9888/13206  pred_single 75.60%
+    10592/13206  pred_single 76.69%
+    11296/13206  pred_single 77.71%
+    12000/13206  pred_single 74.09%
+    12704/13206  pred_single 73.78%
+  ResidualMaskingNetwork__comb__seed2003__AffectNet.tsv: fini en 1151 s, 11.5 images/s en regime etabli ; pred_single 73.51%
+[04/12 03:38:45] tache 16/18 : EmoNeXt comb graine 2001 FER2013,RafDB,AffectNet
+  EmoNeXt__comb__seed2001__FER2013.tsv: 7178 images a traiter (sur 7178), poids EmoNeXt_tiny_combined_2026-10-21_11-55-07.pt
+    32/7178  pred_single 59.38%
+    2144/7178  pred_single 62.59%
+    4192/7178  pred_single 74.98%
+    6240/7178  pred_single 71.67%
+  EmoNeXt__comb__seed2001__FER2013.tsv: fini en 213 s, 34.3 images/s en regime etabli ; pred_single 73.07%
+  EmoNeXt__comb__seed2001__RafDB.tsv: 3068 images a traiter (sur 3068), poids EmoNeXt_tiny_combined_2026-10-21_11-55-07.pt
+    32/3068  pred_single 71.88%
+    2112/3068  pred_single 88.35%
+  EmoNeXt__comb__seed2001__RafDB.tsv: fini en 94 s, 34.0 images/s en regime etabli ; pred_single 86.99%
+  EmoNeXt__comb__seed2001__AffectNet.tsv: 13206 images a traiter (sur 13206), poids EmoNeXt_tiny_combined_2026-10-21_11-55-07.pt
+    32/13206  pred_single 43.75%
+    2112/13206  pred_single 53.50%
+    4160/13206  pred_single 54.11%
+    6208/13206  pred_single 63.95%
+    8256/13206  pred_single 71.51%
+    10304/13206  pred_single 76.28%
+    12352/13206  pred_single 74.49%
+  EmoNeXt__comb__seed2001__AffectNet.tsv: fini en 393 s, 34.0 images/s en regime etabli ; pred_single 74.31%
+[04/12 03:50:28] tache 17/18 : EmoNeXt comb graine 2002 FER2013,RafDB,AffectNet
+  EmoNeXt__comb__seed2002__FER2013.tsv: 7178 images a traiter (sur 7178), poids EmoNeXt_tiny_combined_2026-10-26_20-44-11.pt
+    32/7178  pred_single 50.00%
+    2112/7178  pred_single 60.37%
+    4160/7178  pred_single 73.39%
+    6208/7178  pred_single 70.26%
+  EmoNeXt__comb__seed2002__FER2013.tsv: fini en 215 s, 34.0 images/s en regime etabli ; pred_single 71.89%
+  EmoNeXt__comb__seed2002__RafDB.tsv: 3068 images a traiter (sur 3068), poids EmoNeXt_tiny_combined_2026-10-26_20-44-11.pt
+    32/3068  pred_single 78.12%
+    2112/3068  pred_single 89.20%
+  EmoNeXt__comb__seed2002__RafDB.tsv: fini en 94 s, 34.0 images/s en regime etabli ; pred_single 87.74%
+  EmoNeXt__comb__seed2002__AffectNet.tsv: 13206 images a traiter (sur 13206), poids EmoNeXt_tiny_combined_2026-10-26_20-44-11.pt
+    32/13206  pred_single 46.88%
+    2080/13206  pred_single 54.95%
+    4128/13206  pred_single 54.34%
+    6176/13206  pred_single 63.99%
+    8224/13206  pred_single 71.61%
+    10208/13206  pred_single 76.26%
+    12160/13206  pred_single 74.46%
+  EmoNeXt__comb__seed2002__AffectNet.tsv: fini en 401 s, 33.3 images/s en regime etabli ; pred_single 74.11%
+[04/12 04:02:22] tache 18/18 : EmoNeXt comb graine 2003 FER2013,RafDB,AffectNet
+  EmoNeXt__comb__seed2003__FER2013.tsv: 7178 images a traiter (sur 7178), poids EmoNeXt_tiny_combined_2026-11-03_03-04-57.pt
+    32/7178  pred_single 62.50%
+    2112/7178  pred_single 61.55%
+    4160/7178  pred_single 74.28%
+    6208/7178  pred_single 70.73%
+  EmoNeXt__comb__seed2003__FER2013.tsv: fini en 215 s, 34.1 images/s en regime etabli ; pred_single 72.19%
+  EmoNeXt__comb__seed2003__RafDB.tsv: 3068 images a traiter (sur 3068), poids EmoNeXt_tiny_combined_2026-11-03_03-04-57.pt
+    32/3068  pred_single 84.38%
+    2112/3068  pred_single 88.54%
+  EmoNeXt__comb__seed2003__RafDB.tsv: fini en 94 s, 34.0 images/s en regime etabli ; pred_single 86.99%
+  EmoNeXt__comb__seed2003__AffectNet.tsv: 13206 images a traiter (sur 13206), poids EmoNeXt_tiny_combined_2026-11-03_03-04-57.pt
+    32/13206  pred_single 46.88%
+    2112/13206  pred_single 53.31%
+    4160/13206  pred_single 54.09%
+    6208/13206  pred_single 64.26%
+    8256/13206  pred_single 71.71%
+    10304/13206  pred_single 76.37%
+    12352/13206  pred_single 74.51%
+  EmoNeXt__comb__seed2003__AffectNet.tsv: fini en 394 s, 33.8 images/s en regime etabli ; pred_single 74.28%
+[04/12 04:14:09] TERMINE ; taches en echec : aucune
+[04/12 04:16:52] tache 1/26 : EmoNeXt spec graine 2001 FER2013,RafDB,AffectNet
+  EmoNeXt__spec__seed2001__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__spec__seed2001__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__spec__seed2001__AffectNet.tsv: deja complet (14518 images)
+[04/12 04:16:55] tache 2/26 : EmoNeXt spec graine 2002 FER2013,RafDB,AffectNet
+  EmoNeXt__spec__seed2002__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__spec__seed2002__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__spec__seed2002__AffectNet.tsv: deja complet (14518 images)
+[04/12 04:16:57] tache 3/26 : EmoNeXt spec graine 2003 FER2013,RafDB,AffectNet
+  EmoNeXt__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 04:17:00] tache 4/26 : EmoNeXt spec graine 2001 FER2013 (dix recadrages)
+  EmoNeXt__spec__seed2001__FER2013__ten.tsv: deja complet (7178 images)
+[04/12 04:17:02] tache 5/26 : EmoNeXt spec graine 2002 FER2013 (dix recadrages)
+  EmoNeXt__spec__seed2002__FER2013__ten.tsv: deja complet (7178 images)
+[04/12 04:17:05] tache 6/26 : EmoNeXt spec graine 2003 FER2013 (dix recadrages)
+  EmoNeXt__spec__seed2003__FER2013__ten.tsv: deja complet (7178 images)
+[04/12 04:17:07] tache 7/26 : Shuffle spec graine 2003 FER2013,RafDB,AffectNet
+  Shuffle__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  Shuffle__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  Shuffle__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 04:17:10] tache 8/26 : ResEmoteNet spec graine 2003 FER2013,RafDB,AffectNet
+  ResEmoteNet__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  ResEmoteNet__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  ResEmoteNet__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 04:17:13] tache 9/26 : MSSTNet spec graine 2003 FER2013,RafDB,AffectNet
+  MSSTNet__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  MSSTNet__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  MSSTNet__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 04:17:16] tache 10/26 : LOGO-Former spec graine 2003 FER2013,RafDB,AffectNet
+  LOGO-Former__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  LOGO-Former__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  LOGO-Former__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 04:17:19] tache 11/26 : ResidualMaskingNetwork spec graine 2003 FER2013,RafDB,AffectNet
+  ResidualMaskingNetwork__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  ResidualMaskingNetwork__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  ResidualMaskingNetwork__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 04:17:21] tache 12/26 : Shuffle comb graine 2003 FER2013,RafDB,AffectNet
+  Shuffle__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  Shuffle__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  Shuffle__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 04:17:24] tache 13/26 : ResEmoteNet comb graine 2003 FER2013,RafDB,AffectNet
+  ResEmoteNet__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  ResEmoteNet__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  ResEmoteNet__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 04:17:27] tache 14/26 : LOGO-Former comb graine 2003 FER2013,RafDB,AffectNet
+  LOGO-Former__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  LOGO-Former__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  LOGO-Former__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 04:17:30] tache 15/26 : ResidualMaskingNetwork comb graine 2003 FER2013,RafDB,AffectNet
+  ResidualMaskingNetwork__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  ResidualMaskingNetwork__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  ResidualMaskingNetwork__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 04:17:32] tache 16/26 : EmoNeXt comb graine 2001 FER2013,RafDB,AffectNet
+  EmoNeXt__comb__seed2001__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__comb__seed2001__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__comb__seed2001__AffectNet.tsv: deja complet (13206 images)
+[04/12 04:17:35] tache 17/26 : EmoNeXt comb graine 2002 FER2013,RafDB,AffectNet
+  EmoNeXt__comb__seed2002__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__comb__seed2002__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__comb__seed2002__AffectNet.tsv: deja complet (13206 images)
+[04/12 04:17:38] tache 18/26 : EmoNeXt comb graine 2003 FER2013,RafDB,AffectNet
+  EmoNeXt__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 04:17:41] tache 19/26 : EmoNeXt spec graine 2001 AffectNet (7 classes)
+  EmoNeXt__spec__seed2001__AffectNet__7cl.tsv: 14518 images a traiter (sur 14518), poids EmoNeXt_tiny_AffectNet_2026-10-21_06-58-01.pt
+    32/14518  pred_single 43.75%  pred_7 50.00%
+    1920/14518  pred_single 52.03%  pred_7 50.36%
+    3744/14518  pred_single 57.53%  pred_7 35.20%
+    5728/14518  pred_single 55.19%  pred_7 40.85%
+    7712/14518  pred_single 63.67%  pred_7 53.05%
+    9760/14518  pred_single 70.27%  pred_7 61.90%
+    11808/14518  pred_single 74.50%  pred_7 67.68%
+    13856/14518  pred_single 72.38%  pred_7 66.77%
+  EmoNeXt__spec__seed2001__AffectNet__7cl.tsv: fini en 450 s, 32.6 images/s en regime etabli ; pred_single 72.21%  pred_7 67.01%
+[04/12 04:25:14] tache 20/26 : EmoNeXt spec graine 2002 AffectNet (7 classes)
+  EmoNeXt__spec__seed2002__AffectNet__7cl.tsv: 14518 images a traiter (sur 14518), poids EmoNeXt_tiny_AffectNet_2026-10-26_06-13-52.pt
+    32/14518  pred_single 37.50%  pred_7 43.75%
+    2112/14518  pred_single 53.46%  pred_7 45.17%
+    4160/14518  pred_single 56.42%  pred_7 37.09%
+    6208/14518  pred_single 56.41%  pred_7 43.56%
+    8256/14518  pred_single 65.50%  pred_7 55.84%
+    10304/14518  pred_single 71.38%  pred_7 63.65%
+    12352/14518  pred_single 75.05%  pred_7 68.76%
+    14400/14518  pred_single 71.89%  pred_7 66.87%
+  EmoNeXt__spec__seed2002__AffectNet__7cl.tsv: fini en 431 s, 34.0 images/s en regime etabli ; pred_single 71.87%  pred_7 66.93%
+[04/12 04:32:28] tache 21/26 : EmoNeXt spec graine 2003 AffectNet (7 classes)
+  EmoNeXt__spec__seed2003__AffectNet__7cl.tsv: 14518 images a traiter (sur 14518), poids EmoNeXt_tiny_AffectNet_2026-11-02_22-07-51.pt
+    32/14518  pred_single 46.88%  pred_7 50.00%
+    2112/14518  pred_single 53.27%  pred_7 45.88%
+    4160/14518  pred_single 56.90%  pred_7 37.40%
+    6208/14518  pred_single 56.96%  pred_7 43.96%
+    8256/14518  pred_single 66.04%  pred_7 56.26%
+    10304/14518  pred_single 71.87%  pred_7 64.04%
+    12352/14518  pred_single 74.13%  pred_7 67.92%
+    14400/14518  pred_single 71.08%  pred_7 66.16%
+  EmoNeXt__spec__seed2003__AffectNet__7cl.tsv: fini en 433 s, 33.8 images/s en regime etabli ; pred_single 71.10%  pred_7 66.28%
+[04/12 04:39:45] tache 22/26 : Shuffle spec graine 2003 AffectNet (7 classes)
+  Shuffle__spec__seed2003__AffectNet__7cl.tsv: 14518 images a traiter (sur 14518), poids shuffvit_affectnet.pt
+    32/14518  pred_single 46.88%  pred_7 50.00%
+    9696/14518  pred_single 64.44%  pred_7 56.91%
+  Shuffle__spec__seed2003__AffectNet__7cl.tsv: fini en 95 s, 160.1 images/s en regime etabli ; pred_single 67.27%  pred_7 62.74%
+[04/12 04:41:22] tache 23/26 : ResEmoteNet spec graine 2003 AffectNet (7 classes)
+  ResEmoteNet__spec__seed2003__AffectNet__7cl.tsv: 14518 images a traiter (sur 14518), poids best_model_AffectNet.pth
+    32/14518  pred_single 25.00%  pred_7 28.12%
+  ResEmoteNet__spec__seed2003__AffectNet__7cl.tsv: fini en 55 s, 286.2 images/s en regime etabli ; pred_single 62.72%  pred_7 59.32%
+[04/12 04:42:20] tache 24/26 : MSSTNet spec graine 2003 AffectNet (7 classes)
+  MSSTNet__spec__seed2003__AffectNet__7cl.tsv: 14518 images a traiter (sur 14518), poids msstnet_best_AffectNet.pt
+    32/14518  pred_single 46.88%  pred_7 53.12%
+    1280/14518  pred_single 51.17%  pred_7 53.67%
+    2528/14518  pred_single 53.32%  pred_7 36.79%
+[04/12 11:00:36] tache 1/26 : EmoNeXt spec graine 2001 FER2013,RafDB,AffectNet
+  EmoNeXt__spec__seed2001__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__spec__seed2001__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__spec__seed2001__AffectNet.tsv: deja complet (14518 images)
+[04/12 11:00:49] tache 2/26 : EmoNeXt spec graine 2002 FER2013,RafDB,AffectNet
+  EmoNeXt__spec__seed2002__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__spec__seed2002__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__spec__seed2002__AffectNet.tsv: deja complet (14518 images)
+[04/12 11:00:51] tache 3/26 : EmoNeXt spec graine 2003 FER2013,RafDB,AffectNet
+  EmoNeXt__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 11:00:54] tache 4/26 : EmoNeXt spec graine 2001 FER2013 (dix recadrages)
+  EmoNeXt__spec__seed2001__FER2013__ten.tsv: deja complet (7178 images)
+[04/12 11:00:56] tache 5/26 : EmoNeXt spec graine 2002 FER2013 (dix recadrages)
+  EmoNeXt__spec__seed2002__FER2013__ten.tsv: deja complet (7178 images)
+[04/12 11:00:59] tache 6/26 : EmoNeXt spec graine 2003 FER2013 (dix recadrages)
+  EmoNeXt__spec__seed2003__FER2013__ten.tsv: deja complet (7178 images)
+[04/12 11:01:01] tache 7/26 : Shuffle spec graine 2003 FER2013,RafDB,AffectNet
+  Shuffle__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  Shuffle__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  Shuffle__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 11:01:04] tache 8/26 : ResEmoteNet spec graine 2003 FER2013,RafDB,AffectNet
+  ResEmoteNet__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  ResEmoteNet__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  ResEmoteNet__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 11:01:06] tache 9/26 : MSSTNet spec graine 2003 FER2013,RafDB,AffectNet
+  MSSTNet__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  MSSTNet__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  MSSTNet__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 11:01:09] tache 10/26 : LOGO-Former spec graine 2003 FER2013,RafDB,AffectNet
+  LOGO-Former__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  LOGO-Former__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  LOGO-Former__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 11:01:11] tache 11/26 : ResidualMaskingNetwork spec graine 2003 FER2013,RafDB,AffectNet
+  ResidualMaskingNetwork__spec__seed2003__FER2013.tsv: deja complet (7178 images)
+  ResidualMaskingNetwork__spec__seed2003__RafDB.tsv: deja complet (3068 images)
+  ResidualMaskingNetwork__spec__seed2003__AffectNet.tsv: deja complet (14518 images)
+[04/12 11:01:14] tache 12/26 : Shuffle comb graine 2003 FER2013,RafDB,AffectNet
+  Shuffle__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  Shuffle__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  Shuffle__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 11:01:16] tache 13/26 : ResEmoteNet comb graine 2003 FER2013,RafDB,AffectNet
+  ResEmoteNet__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  ResEmoteNet__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  ResEmoteNet__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 11:01:19] tache 14/26 : LOGO-Former comb graine 2003 FER2013,RafDB,AffectNet
+  LOGO-Former__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  LOGO-Former__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  LOGO-Former__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 11:01:21] tache 15/26 : ResidualMaskingNetwork comb graine 2003 FER2013,RafDB,AffectNet
+  ResidualMaskingNetwork__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  ResidualMaskingNetwork__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  ResidualMaskingNetwork__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 11:01:24] tache 16/26 : EmoNeXt comb graine 2001 FER2013,RafDB,AffectNet
+  EmoNeXt__comb__seed2001__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__comb__seed2001__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__comb__seed2001__AffectNet.tsv: deja complet (13206 images)
+[04/12 11:01:26] tache 17/26 : EmoNeXt comb graine 2002 FER2013,RafDB,AffectNet
+  EmoNeXt__comb__seed2002__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__comb__seed2002__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__comb__seed2002__AffectNet.tsv: deja complet (13206 images)
+[04/12 11:01:28] tache 18/26 : EmoNeXt comb graine 2003 FER2013,RafDB,AffectNet
+  EmoNeXt__comb__seed2003__FER2013.tsv: deja complet (7178 images)
+  EmoNeXt__comb__seed2003__RafDB.tsv: deja complet (3068 images)
+  EmoNeXt__comb__seed2003__AffectNet.tsv: deja complet (13206 images)
+[04/12 11:01:31] tache 19/26 : EmoNeXt spec graine 2001 AffectNet (7 classes)
+  EmoNeXt__spec__seed2001__AffectNet__7cl.tsv: deja complet (14518 images)
+[04/12 11:01:33] tache 20/26 : EmoNeXt spec graine 2002 AffectNet (7 classes)
+  EmoNeXt__spec__seed2002__AffectNet__7cl.tsv: deja complet (14518 images)
+[04/12 11:01:36] tache 21/26 : EmoNeXt spec graine 2003 AffectNet (7 classes)
+  EmoNeXt__spec__seed2003__AffectNet__7cl.tsv: deja complet (14518 images)
+[04/12 11:01:38] tache 22/26 : Shuffle spec graine 2003 AffectNet (7 classes)
+  Shuffle__spec__seed2003__AffectNet__7cl.tsv: deja complet (14518 images)
+[04/12 11:01:41] tache 23/26 : ResEmoteNet spec graine 2003 AffectNet (7 classes)
+  ResEmoteNet__spec__seed2003__AffectNet__7cl.tsv: deja complet (14518 images)
+[04/12 11:01:43] tache 24/26 : MSSTNet spec graine 2003 AffectNet (7 classes)
+  MSSTNet__spec__seed2003__AffectNet__7cl.tsv: 11414 images a traiter (sur 14518), poids msstnet_best_AffectNet.pt
+    32/11414  pred_single 50.00%  pred_7 56.25%
+    1216/11414  pred_single 47.70%  pred_7 50.41%
+    2368/11414  pred_single 46.28%  pred_7 47.68%
+    3648/11414  pred_single 56.50%  pred_7 57.40%
+    4928/11414  pred_single 65.73%  pred_7 66.40%
+    6240/11414  pred_single 71.84%  pred_7 72.37%
+    7552/11414  pred_single 75.86%  pred_7 76.30%
+    8768/11414  pred_single 77.73%  pred_7 78.27%
+    9952/11414  pred_single 74.99%  pred_7 75.55%
+    11168/11414  pred_single 72.77%  pred_7 73.57%
+  MSSTNet__spec__seed2003__AffectNet__7cl.tsv: fini en 563 s, 20.4 images/s en regime etabli ; pred_single 72.60%  pred_7 73.44%
+[04/12 11:11:10] tache 25/26 : LOGO-Former spec graine 2003 AffectNet (7 classes)
+  LOGO-Former__spec__seed2003__AffectNet__7cl.tsv: 14518 images a traiter (sur 14518), poids logoformer_affectnet.pt
+    32/14518  pred_single 40.62%  pred_7 46.88%
+    1888/14518  pred_single 47.99%  pred_7 47.14%
+    3712/14518  pred_single 52.61%  pred_7 32.57%
+    5632/14518  pred_single 50.36%  pred_7 37.36%
+    7520/14518  pred_single 59.35%  pred_7 49.61%
+    9440/14518  pred_single 66.47%  pred_7 58.72%
+    11360/14518  pred_single 70.75%  pred_7 64.31%
+    13312/14518  pred_single 69.08%  pred_7 63.69%
+  LOGO-Former__spec__seed2003__AffectNet__7cl.tsv: fini en 466 s, 31.4 images/s en regime etabli ; pred_single 68.42%  pred_7 63.71%
+[04/12 11:18:59] tache 26/26 : ResidualMaskingNetwork spec graine 2003 AffectNet (7 classes)
+  ResidualMaskingNetwork__spec__seed2003__AffectNet__7cl.tsv: 14518 images a traiter (sur 14518), poids resmasking_dropout1_affectnet_best.pt
+    32/14518  pred_single 43.75%  pred_7 46.88%
+    736/14518  pred_single 50.27%  pred_7 53.94%
+    1440/14518  pred_single 52.22%  pred_7 55.76%
+    2144/14518  pred_single 53.40%  pred_7 45.06%
+    2848/14518  pred_single 57.41%  pred_7 33.92%
+    3552/14518  pred_single 56.42%  pred_7 34.04%
+    4256/14518  pred_single 55.57%  pred_7 37.29%
+    4960/14518  pred_single 54.44%  pred_7 38.81%
+    5664/14518  pred_single 53.87%  pred_7 40.18%
+    6368/14518  pred_single 56.30%  pred_7 44.13%
+    7072/14518  pred_single 59.97%  pred_7 49.01%
+    7776/14518  pred_single 63.01%  pred_7 53.05%
+    8480/14518  pred_single 65.60%  pred_7 56.46%
+    9184/14518  pred_single 67.80%  pred_7 59.36%
+    9888/14518  pred_single 69.70%  pred_7 61.86%
+    10592/14518  pred_single 71.37%  pred_7 64.05%
+    11296/14518  pred_single 72.78%  pred_7 65.94%
+    12000/14518  pred_single 73.90%  pred_7 67.54%
+    12704/14518  pred_single 74.18%  pred_7 68.24%
+    13408/14518  pred_single 71.51%  pred_7 65.95%
+    14112/14518  pred_single 71.37%  pred_7 66.26%
+  ResidualMaskingNetwork__spec__seed2003__AffectNet__7cl.tsv: fini en 1283 s, 11.3 images/s en regime etabli ; pred_single 71.36%  pred_7 66.50%
+[04/12 11:40:28] TERMINE ; taches en echec : aucune

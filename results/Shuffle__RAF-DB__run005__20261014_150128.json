@@ -1,0 +1,96 @@
+{
+  "model": "Shuffle",
+  "dataset": "RAF-DB",
+  "run_number": 5,
+  "timestamp": "20261014_150128",
+  "seed": 2003,
+  "epochs": 20,
+  "minutes": 39.269943531354265,
+  "num_classes": 7,
+  "class_names": [
+    "surprise",
+    "fear",
+    "disgust",
+    "happiness",
+    "sadness",
+    "anger",
+    "neutral"
+  ],
+  "accuracy": 82.04041720990874,
+  "f1_macro": 72.95724164120074,
+  "f1_weighted": 81.95820780319677,
+  "confusion_matrix": [
+    [
+      275,
+      9,
+      8,
+      8,
+      6,
+      6,
+      17
+    ],
+    [
+      10,
+      41,
+      2,
+      5,
+      10,
+      3,
+      3
+    ],
+    [
+      4,
+      2,
+      76,
+      14,
+      18,
+      15,
+      31
+    ],
+    [
+      12,
+      2,
+      13,
+      1098,
+      18,
+      5,
+      37
+    ],
+    [
+      6,
+      1,
+      16,
+      18,
+      384,
+      8,
+      45
+    ],
+    [
+      5,
+      9,
+      9,
+      8,
+      9,
+      112,
+      10
+    ],
+    [
+      29,
+      0,
+      26,
+      29,
+      59,
+      6,
+      531
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "selection": "validation",
+    "best_epoch": 16,
+    "best_val_accuracy": 81.07667210440457,
+    "val_fraction": 0.1,
+    "batch_size": 32,
+    "device": "mps"
+  }
+}

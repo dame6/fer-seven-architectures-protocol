@@ -1,0 +1,4 @@
+Test set,Accuracy combine (%),F1 macro combine (%),F1 pondere combine (%),Accuracy specifique (%),Delta accuracy (pts)
+FER2013,60.76,58.53,60.39,60.8,-0.04
+RafDB,77.8,68.82,77.75,78.72,-0.91
+AffectNet,66.64,61.48,64.71,62.72,3.93

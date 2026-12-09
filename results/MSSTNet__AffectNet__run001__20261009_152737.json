@@ -1,0 +1,115 @@
+{
+  "model": "MSSTNet",
+  "dataset": "AffectNet",
+  "run_number": 1,
+  "timestamp": "20261009_152737",
+  "seed": 2001,
+  "epochs": 8,
+  "minutes": 150.3595348715782,
+  "num_classes": 8,
+  "class_names": [
+    "angry",
+    "contempt",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 69.20374707259953,
+  "f1_macro": 65.44703880539426,
+  "f1_weighted": 68.095006650655,
+  "confusion_matrix": [
+    [
+      820,
+      69,
+      263,
+      112,
+      1,
+      6,
+      337,
+      110
+    ],
+    [
+      103,
+      740,
+      79,
+      20,
+      36,
+      85,
+      124,
+      125
+    ],
+    [
+      145,
+      54,
+      625,
+      71,
+      18,
+      39,
+      201,
+      95
+    ],
+    [
+      78,
+      16,
+      81,
+      841,
+      2,
+      3,
+      272,
+      371
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2456,
+      248,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      94,
+      2270,
+      0,
+      1
+    ],
+    [
+      39,
+      17,
+      20,
+      34,
+      0,
+      1,
+      1443,
+      30
+    ],
+    [
+      41,
+      39,
+      44,
+      240,
+      59,
+      523,
+      122,
+      852
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "selection": "validation",
+    "best_epoch": 8,
+    "best_val_accuracy": 71.57045313469894,
+    "epochs_budget": 10,
+    "val_fraction": 0.1,
+    "batch_size": 16,
+    "device": "mps"
+  }
+}

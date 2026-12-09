@@ -1,0 +1,97 @@
+{
+  "model": "ResEmoteNet",
+  "dataset": "AffectNet",
+  "run_number": 2,
+  "timestamp": "20261009_064043",
+  "seed": 2001,
+  "epochs": 80,
+  "minutes": 469.8939699014028,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 66.40920793578677,
+  "f1_macro": 61.17280010559666,
+  "f1_weighted": 64.43156627046412,
+  "confusion_matrix": [
+    [
+      795,
+      229,
+      107,
+      7,
+      35,
+      424,
+      121
+    ],
+    [
+      257,
+      461,
+      60,
+      36,
+      46,
+      278,
+      110
+    ],
+    [
+      124,
+      62,
+      622,
+      17,
+      25,
+      355,
+      459
+    ],
+    [
+      3,
+      1,
+      1,
+      2419,
+      274,
+      5,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      193,
+      2170,
+      4,
+      0
+    ],
+    [
+      19,
+      9,
+      16,
+      0,
+      6,
+      1525,
+      9
+    ],
+    [
+      64,
+      41,
+      208,
+      86,
+      542,
+      201,
+      778
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "trained_on": "combined",
+    "epochs_run": 57,
+    "combined_train_size": 49976,
+    "test_images_used": 13206,
+    "dropped_test_classes": [
+      "Contempt"
+    ]
+  }
+}

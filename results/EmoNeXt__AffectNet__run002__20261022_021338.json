@@ -1,0 +1,95 @@
+{
+  "model": "EmoNeXt",
+  "dataset": "AffectNet",
+  "run_number": 2,
+  "timestamp": "20261022_021338",
+  "seed": 2001,
+  "epochs": 20,
+  "minutes": 854.2744112332662,
+  "num_classes": 7,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "accuracy": 74.22383764955323,
+  "f1_macro": 70.77646764640359,
+  "f1_weighted": 73.1000150857487,
+  "confusion_matrix": [
+    [
+      941,
+      246,
+      88,
+      5,
+      40,
+      313,
+      85
+    ],
+    [
+      163,
+      723,
+      50,
+      31,
+      49,
+      173,
+      59
+    ],
+    [
+      84,
+      85,
+      863,
+      5,
+      7,
+      249,
+      371
+    ],
+    [
+      0,
+      1,
+      4,
+      2509,
+      187,
+      1,
+      2
+    ],
+    [
+      2,
+      0,
+      1,
+      113,
+      2244,
+      5,
+      3
+    ],
+    [
+      13,
+      7,
+      11,
+      0,
+      2,
+      1544,
+      7
+    ],
+    [
+      39,
+      36,
+      206,
+      77,
+      469,
+      115,
+      978
+    ]
+  ],
+  "per_class": null,
+  "extra": {
+    "trained_on": "combined",
+    "eval_transform": "val_transform (center crop, sans TenCrop)",
+    "model_size": "tiny",
+    "in_22k": true,
+    "batch_size": 16
+  }
+}
