@@ -50,6 +50,15 @@ and a training resumes at the last saved epoch.
   We adapted it to the common protocol.
 - Comments and some notebook texts are written in French.
 
+## License
+
+The code written for this study (`run_all.py`, `harmonisation.py`,
+`combined_dataset.py`, `results_io.py`, `resumable.py`, the analysis scripts and
+our adaptations) is released under the MIT License (see `LICENSE`). The code of
+each studied model comes from its authors and keeps its own license: see the
+`LICENSE` file in its folder when there is one, and the original repository
+otherwise. The datasets keep the licenses of their own providers.
+
 ## Citation
 
 The reference of the article will be added here once it is published.
