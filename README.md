@@ -17,6 +17,7 @@ our accuracies with the published values.
 | `run_all.py`, `harmonisation.py`, `combined_dataset.py`, `results_io.py`, `resumable.py` | Common protocol: seeds, splits, combined training, result files, resuming a run |
 | `results/` | One JSON file per training run (126 files) |
 | `analyse/` | Scripts and outputs for the analyses of the article (duplicates between training and test images, image sources in AffectNet, McNemar tests, bootstrap) |
+| `DEVIATIONS.md` | Log of all deviations from the original papers and from the planned protocol, and of the analysis choices made after seeing the results |
 | `requirements-fer.txt` | Python packages used for the training runs |
 | `Colab_Quickstart.ipynb`, `Resultats_Comparatifs.ipynb` | Quick start on Google Colab and a notebook that compares the results |
 
